@@ -1022,6 +1022,7 @@ header.mobile-hidden {
   .list-header h3 { font-size: 13px; margin: 0; }
   .list-header button { font-size: 11px; padding: 3px 8px; margin: 0; }
   .comment-form-grid { grid-template-columns: 1fr !important; }
+  .viewer-pane img { max-width: 92% !important; }
   #searchInput {
     font-size: 13px;
     padding: 10px 12px;
@@ -1035,17 +1036,19 @@ header.mobile-hidden {
 </head>
 <body>
 
-<div id="lightbox" style="display:none; position:fixed; inset:0; width:100vw; height:100vh; background:rgba(0,0,0,0.92); z-index:999999; justify-content:center; align-items:center; flex-direction:column; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); user-select:none;" onclick="if(event.target === this) window.closeLightbox();">
-    <div style="position:fixed; top:16px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:center; z-index:1000001; background:rgba(15,23,42,0.85); padding:6px 12px; border-radius:30px; border:1px solid rgba(255,255,255,0.2);">
-        <button type="button" onclick="window.zoomLightbox(0.25)" title="تكبير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">🔍+</button>
-        <button type="button" onclick="window.zoomLightbox(-0.25)" title="تصغير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">🔍-</button>
-        <button type="button" onclick="window.rotateLightbox(90)" title="تدوير 90 درجة" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">↻ تدوير</button>
-        <button type="button" onclick="window.resetLightboxTransform()" title="إعادة ضبط" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">↺</button>
-        <button type="button" onclick="window.closeLightbox()" title="إغلاق التكبير (ESC)" style="background:rgba(239,68,68,0.85); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 14px; border-radius:20px; cursor:pointer; font-weight:bold; display:flex; align-items:center; gap:5px;">
-            <span style="font-size:16px; line-height:1;">&times;</span> إغلاق
+<div id="lightbox" style="display:none; position:fixed; inset:0; width:100vw; height:100vh; height:100dvh; padding:10px; gap:10px; background:rgba(0,0,0,0.94); z-index:999999; flex-direction:column; align-items:center; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); user-select:none;" onclick="if(event.target === this) window.closeLightbox();">
+    <div style="flex-shrink:0; display:flex; align-items:center; gap:6px; flex-wrap:nowrap; justify-content:center; max-width:100%; overflow-x:auto; background:rgba(15,23,42,0.92); padding:6px 10px; border-radius:30px; border:1px solid rgba(255,255,255,0.2); z-index:2;">
+        <button type="button" onclick="window.zoomLightbox(0.25)" title="تكبير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:5px 10px; border-radius:20px; cursor:pointer; font-weight:bold; white-space:nowrap;">🔍+</button>
+        <button type="button" onclick="window.zoomLightbox(-0.25)" title="تصغير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:5px 10px; border-radius:20px; cursor:pointer; font-weight:bold; white-space:nowrap;">🔍-</button>
+        <button type="button" onclick="window.rotateLightbox(90)" title="تدوير 90 درجة" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:5px 10px; border-radius:20px; cursor:pointer; font-weight:bold; white-space:nowrap;">↻ تدوير</button>
+        <button type="button" onclick="window.resetLightboxTransform()" title="إعادة ضبط" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:5px 10px; border-radius:20px; cursor:pointer; font-weight:bold; white-space:nowrap;">↺</button>
+        <button type="button" onclick="window.closeLightbox()" title="إغلاق التكبير (ESC)" style="background:rgba(239,68,68,0.9); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:bold; display:inline-flex; align-items:center; gap:4px; white-space:nowrap;">
+            <span style="font-size:15px; line-height:1;">&times;</span> إغلاق
         </button>
     </div>
-    <img id="lightboxImg" style="max-width:90vw; max-height:82vh; object-fit:contain; border-radius:10px; box-shadow: 0 0 35px rgba(0,0,0,0.85); transition:transform 0.2s ease;" alt="صورة مكبرة">
+    <div id="lightboxStage" style="flex:1; width:100%; min-height:0; display:flex; align-items:center; justify-content:center; overflow:auto; position:relative; z-index:1;" onclick="if(event.target === this) window.closeLightbox();">
+        <img id="lightboxImg" style="max-width:96%; max-height:100%; object-fit:contain; border-radius:10px; box-shadow: 0 0 35px rgba(0,0,0,0.85); transition:transform 0.2s ease; transform-origin:center center;" alt="صورة مكبرة">
+    </div>
 </div>
 <script>
 window.lbZoom = 1;
