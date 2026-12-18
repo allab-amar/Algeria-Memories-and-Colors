@@ -2495,12 +2495,6 @@ const ARCHIVE = [
     "place": ""
   },
   {
-    "name": "BENMAIZA Mohamed",
-    "image": "",
-    "year": "",
-    "place": ""
-  },
-  {
     "name": "BENMERABET said",
     "image": "images/img_1788616783553_205.jpg",
     "year": "",
