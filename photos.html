@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Algeria’s Memories and Colors — أرشيف الصور</title>
+<meta name="description" content="أرشيف صور ملفات «المبحوث عنهم» خلال الفترة الاستعمارية في الجزائر — البحث بالاسم واللقب.">
+<link rel="icon" type="image/jpeg" href="images/header-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Algeria’s Memories and Colors — أرشيف الصور">
+<meta property="og:description" content="ابحث في أرشيف صور وملفات «المبحوث عنهم» خلال الفترة الاستعمارية في الجزائر.">
+<meta property="og:image" content="images/header-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C78NKFY91N"></script>
 <script src="comments_data.js"></script>
@@ -17,6 +24,12 @@ window.currentViewerDownloadName = '';
 window.currentViewerIndex = 0;
 window.currentViewerPersonName = '';
 window.currentCaptchaAnswer = 9;
+
+// إعدادات إرسال الشهادات إلى البريد الإلكتروني للإدارة
+window.COMMENT_SUBMISSION_CONFIG = {
+  endpoint: '',
+  web3formsAccessKey: '0c248e9c-0f3d-4057-87af-26791da87fe1'
+};
 
 // Storage key for local synchronization
 const COMMENTS_STORAGE_KEY = 'algeria_comments_db';
@@ -87,7 +100,7 @@ window.refreshCaptcha = function() {
   if (qEl) qEl.textContent = `${n1} + ${n2}`;
 };
 
-window.submitComment = function(e) {
+window.submitComment = async function(e) {
   e.preventDefault();
   const form = e.target;
   const personName = window.currentViewerPersonName;
@@ -101,6 +114,7 @@ window.submitComment = function(e) {
   const captcha = (form.captchaInput.value || '').trim();
   const errDiv = document.getElementById('commentFormError');
   const succDiv = document.getElementById('commentFormSuccess');
+  const submitBtn = form.querySelector('button[type="submit"]');
   
   if (errDiv) errDiv.style.display = 'none';
   if (succDiv) succDiv.style.display = 'none';
@@ -138,8 +152,58 @@ window.submitComment = function(e) {
     formattedDate: formattedDate,
     createdAt: Date.now()
   };
-  
-  // Save to localStorage
+
+  const origBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = '0.7';
+    submitBtn.innerHTML = '⏳ جاري الإرسال...';
+  }
+
+  // Send remotely if endpoint or Web3Forms key is configured
+  const cfg = window.COMMENT_SUBMISSION_CONFIG || {};
+  try {
+    if (cfg.endpoint) {
+      const res = await fetch(cfg.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(newComment)
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+    } else if (cfg.web3formsAccessKey) {
+      const approvedSample = Object.assign({}, newComment, { status: 'approved' });
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: cfg.web3formsAccessKey,
+          from_name: 'أرشيف الصور — Algeria Memories & Colors',
+          subject: `شهادة جديدة حول: ${personName}`,
+          name: author,
+          email: email,
+          message: `الشخص المعني: ${personName}\nالمرسل: ${author} (${email})\nصلة القرابة: ${relation || '-'}\nالمصدر: ${source || '-'}\n\nنص الشهادة:\n${text}\n\n--- كود جاهز للإضافة في comments_data.js بعد الموافقة ---\n${JSON.stringify(approvedSample, null, 2)}`
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === false) {
+        throw new Error(data.message || ('HTTP ' + res.status));
+      }
+    }
+  } catch (err) {
+    console.error('Remote comment send error:', err);
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '1';
+      submitBtn.innerHTML = origBtnHtml;
+    }
+    if (errDiv) {
+      errDiv.textContent = '⚠️ تعذر إرسال الرسالة حالياً. يرجى التحقق من اتصال الإنترنت وإعادة المحاولة.';
+      errDiv.style.display = 'block';
+    }
+    return;
+  }
+
+  // Save to localStorage for local pending notice
   try {
     let list = [];
     const raw = localStorage.getItem(COMMENTS_STORAGE_KEY);
@@ -368,10 +432,54 @@ window.showInViewer = function(imgsStr, title, downloadName, startIndex = 0, per
     window.currentViewerIndex = startIndex || 0;
     window.currentViewerPersonName = personName || downloadName || '';
     
+    if (window.currentViewerPersonName && window.history && window.history.replaceState) {
+        try {
+            const url = new URL(window.location.href);
+            url.searchParams.delete('q');
+            url.searchParams.set('person', window.currentViewerPersonName);
+            window.history.replaceState(null, '', url.toString());
+        } catch(e) {}
+    }
+
     window.renderViewerPage();
     
     if (window.innerWidth <= 900) {
         viewer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+};
+
+window.copyCurrentPhotoLink = function(btn) {
+    const person = window.currentViewerPersonName || window.currentViewerDownloadName || '';
+    const url = new URL(window.location.href);
+    url.searchParams.delete('q');
+    if (person) url.searchParams.set('person', person);
+    const shareUrl = url.toString();
+
+    const showCopied = () => {
+        if (!btn) return;
+        const orig = btn.innerHTML;
+        btn.innerHTML = '✅ <span class="action-btn-text">تم النسخ!</span>';
+        setTimeout(() => { btn.innerHTML = orig; }, 2000);
+    };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(showCopied).catch(() => {
+            window.prompt('انسخ الرابط التالي لمشاركة الصورة:', shareUrl);
+        });
+    } else {
+        const ta = document.createElement('textarea');
+        ta.value = shareUrl;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+            document.execCommand('copy');
+            showCopied();
+        } catch(e) {
+            window.prompt('انسخ الرابط التالي لمشاركة الصورة:', shareUrl);
+        }
+        ta.remove();
     }
 };
 
@@ -460,6 +568,9 @@ window.renderViewerPage = function() {
     const approvedComments = window.getApprovedCommentsForPerson(personName);
     const approvedCount = approvedComments.length;
     const commentsHtml = window.renderCommentsSectionHtml(personName);
+    const extMatch = String(img || '').match(/\.([a-zA-Z0-9]+)(?:$|\?)/);
+    const fileExt = extMatch ? extMatch[1].toLowerCase() : 'jpg';
+    const downloadFile = `${dn}.${fileExt}`;
     
     let html = `
       <div style="width:100%; text-align:center;">
@@ -470,6 +581,12 @@ window.renderViewerPage = function() {
         <div class="actions photo-viewer-toolbar">
           <button type="button" onclick="window.openLightboxCurrent()" class="viewer-btn-action btn-zoom-action" title="تكبير الصورة">
             👁️ <span class="action-btn-text">تكبير الصورة</span>
+          </button>
+          <button type="button" onclick="window.forceDownload(event, '${esc(img)}', '${esc(downloadFile)}')" class="viewer-btn-action btn-download-action" title="تحميل الصورة">
+            ⬇️ <span class="action-btn-text">تحميل</span>
+          </button>
+          <button type="button" onclick="window.copyCurrentPhotoLink(this)" class="viewer-btn-action btn-share-action" title="نسخ رابط مباشر لهذه الصورة">
+            🔗 <span class="action-btn-text">نسخ الرابط</span>
           </button>
           ${approvedCount > 0 ? `
             <button type="button" onclick="window.toggleViewerComments()" class="viewer-btn-action btn-comments-indicator" id="viewerCommentsToggleBtn" title="عرض التعليقات والشهادات (${approvedCount})">
@@ -716,6 +833,74 @@ header.mobile-hidden {
   transform: translateY(-1px);
 }
 
+.btn-download-action {
+  background: #d4af37;
+  color: #0f172a;
+}
+.btn-download-action:hover {
+  background: #b5952f;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-share-action {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #bfdbfe;
+}
+.btn-share-action:hover {
+  background: #dbeafe;
+  border-color: #60a5fa;
+  transform: translateY(-1px);
+}
+
+/* Alphabet Filter Bar & Pagination */
+.az-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+  direction: ltr;
+  justify-content: center;
+}
+.az-btn {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  border-radius: 7px;
+  padding: 4px 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: sans-serif;
+  transition: all 0.15s ease;
+}
+.az-btn:hover {
+  background: #e2e8f0;
+}
+.az-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+.load-more-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.load-more-btn:hover {
+  background: #e2e8f0;
+}
+
 .btn-comments-indicator {
   background: #fef3c7;
   color: #92400e;
@@ -851,16 +1036,49 @@ header.mobile-hidden {
 <body>
 
 <div id="lightbox" style="display:none; position:fixed; inset:0; width:100vw; height:100vh; background:rgba(0,0,0,0.92); z-index:999999; justify-content:center; align-items:center; flex-direction:column; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); user-select:none;" onclick="if(event.target === this) window.closeLightbox();">
-    <button type="button" onclick="window.closeLightbox()" title="إغلاق التكبير (ESC)" style="position:absolute; top:20px; right:25px; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; font-size:15px; font-family:'Cairo', sans-serif; padding:8px 18px; border-radius:30px; cursor:pointer; font-weight:bold; transition:all 0.2s; display:flex; align-items:center; gap:8px; z-index:1000000;" onmouseover="this.style.background='rgba(239,68,68,0.9)'; this.style.borderColor='transparent';" onmouseout="this.style.background='rgba(255,255,255,0.15)'; this.style.borderColor='rgba(255,255,255,0.3)';">
-        <span style="font-size:18px; line-height:1;">&times;</span> إغلاق التكبير
-    </button>
-    <img id="lightboxImg" style="max-width:92vw; max-height:86vh; object-fit:contain; border-radius:10px; box-shadow: 0 0 35px rgba(0,0,0,0.85);" alt="صورة مكبرة">
+    <div style="position:fixed; top:16px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:center; z-index:1000001; background:rgba(15,23,42,0.85); padding:6px 12px; border-radius:30px; border:1px solid rgba(255,255,255,0.2);">
+        <button type="button" onclick="window.zoomLightbox(0.25)" title="تكبير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">🔍+</button>
+        <button type="button" onclick="window.zoomLightbox(-0.25)" title="تصغير" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">🔍-</button>
+        <button type="button" onclick="window.rotateLightbox(90)" title="تدوير 90 درجة" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">↻ تدوير</button>
+        <button type="button" onclick="window.resetLightboxTransform()" title="إعادة ضبط" style="background:rgba(255,255,255,0.15); border:none; color:#fff; font-size:13px; font-family:'Cairo', sans-serif; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold;">↺</button>
+        <button type="button" onclick="window.closeLightbox()" title="إغلاق التكبير (ESC)" style="background:rgba(239,68,68,0.85); border:none; color:#fff; font-size:14px; font-family:'Cairo', sans-serif; padding:6px 14px; border-radius:20px; cursor:pointer; font-weight:bold; display:flex; align-items:center; gap:5px;">
+            <span style="font-size:16px; line-height:1;">&times;</span> إغلاق
+        </button>
+    </div>
+    <img id="lightboxImg" style="max-width:90vw; max-height:82vh; object-fit:contain; border-radius:10px; box-shadow: 0 0 35px rgba(0,0,0,0.85); transition:transform 0.2s ease;" alt="صورة مكبرة">
 </div>
 <script>
+window.lbZoom = 1;
+window.lbRotation = 0;
+
+window.applyLightboxTransform = function() {
+    const img = document.getElementById('lightboxImg');
+    if (img) {
+        img.style.transform = `scale(${window.lbZoom}) rotate(${window.lbRotation}deg)`;
+    }
+};
+
+window.zoomLightbox = function(delta) {
+    window.lbZoom = Math.min(4, Math.max(0.5, Number((window.lbZoom + delta).toFixed(2))));
+    window.applyLightboxTransform();
+};
+
+window.rotateLightbox = function(deg) {
+    window.lbRotation = (window.lbRotation + deg) % 360;
+    window.applyLightboxTransform();
+};
+
+window.resetLightboxTransform = function() {
+    window.lbZoom = 1;
+    window.lbRotation = 0;
+    window.applyLightboxTransform();
+};
+
 window.openLightbox = function(src) {
     const lb = document.getElementById('lightbox');
     const img = document.getElementById('lightboxImg');
     if (!lb || !img) return;
+    window.resetLightboxTransform();
     img.src = src;
     lb.style.display = 'flex';
     document.body.style.overflow = 'hidden';
@@ -873,9 +1091,22 @@ window.closeLightbox = function() {
     if (!lb) return;
     lb.style.display = 'none';
     if (img) img.src = '';
+    window.resetLightboxTransform();
     document.body.style.overflow = '';
     document.documentElement.style.overflow = '';
 };
+
+document.addEventListener('DOMContentLoaded', () => {
+    const lb = document.getElementById('lightbox');
+    if (lb) {
+        lb.addEventListener('wheel', function(e) {
+            if (lb.style.display === 'flex') {
+                e.preventDefault();
+                window.zoomLightbox(e.deltaY < 0 ? 0.15 : -0.15);
+            }
+        }, { passive: false });
+    }
+});
 
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
@@ -904,10 +1135,6 @@ document.addEventListener('keydown', function(e) {
       <a class="btn-fb" href="https://www.facebook.com/d81em" target="_blank" rel="noopener noreferrer" title="صفحة Mourad Fodhil">
         <svg viewBox="0 0 24 24"><path fill="currentColor" d="M22,12C22,6.48 17.52,2 12,2C6.48,2 2,6.48 2,12C2,16.84 5.44,20.87 10,21.8V15H7.54V12H10V9.82C10,7.42 11.43,6.11 13.62,6.11C14.67,6.11 15.77,6.3 15.77,6.3V8.67H14.56C13.37,8.67 13,9.41 13,10.18V12H15.68L15.25,15H13V21.8C17.56,20.87 22,16.84 22,12Z" /></svg>
         Mourad Fodhil
-      </a>
-      <a class="btn-site-link" href="https://1000autres.org/" target="_blank" rel="noopener noreferrer" title="موقع 1000autres.org — 1000 آخرون (أرشيف مفقودي معركة الجزائر 1957)">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-        1000 آخرون
       </a>
     </div>
   </div>
@@ -972,12 +1199,15 @@ function updateSearchPlaceholder() {
 updateSearchPlaceholder();
 window.addEventListener('resize', updateSearchPlaceholder);
 
-function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-
 const normalizeText = str => String(str || '')
   .toLowerCase()
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '');
+
+const phoneticText = str => normalizeText(str)
+  .replace(/ou/g, 'u')
+  .replace(/ph/g, 'f')
+  .replace(/([a-z])\1+/g, '$1');
 
 function initArchiveIndex() {
   if (typeof ARCHIVE === 'undefined' || !Array.isArray(ARCHIVE)) return;
@@ -988,29 +1218,62 @@ function initArchiveIndex() {
     item._normClean = normalizeText(clean);
     item._normTarget = [item._normClean, normalizeText(item.name), normalizeText(item.keywords), normalizeText(item.arabic_name)].join(' ');
     item._normWords = item._normClean.split(/[\s\-',._\d]+/).filter(Boolean);
+    item._phonWords = item._normWords.map(phoneticText).filter(Boolean);
+    item._firstLetter = (item._normClean.match(/[a-z]/) || ['#'])[0].toUpperCase();
   }
 }
 initArchiveIndex();
 
 function highlightMatches(text, tokensToHighlight) {
-  let escaped = esc(text);
-  if (!tokensToHighlight || tokensToHighlight.length === 0) return escaped;
+  const raw = String(text || '');
+  if (!tokensToHighlight || tokensToHighlight.length === 0) return esc(raw);
   const sortedTokens = [...new Set(tokensToHighlight)].sort((x, y) => y.length - x.length);
+  const ranges = [];
+  const charMap = {
+    'a': '[aàâäáãå]', 'e': '[eéèêë]', 'i': '[iîïíì]', 'o': '[oôöóòõ]',
+    'u': '[uùûüú]', 'c': '[cç]', 'n': '[nñ]', 'y': '[yÿý]'
+  };
+
   for (const tok of sortedTokens) {
     const pattern = tok.split('').map(c => {
-      const charMap = {
-        'a': '[aàâäáãå]', 'e': '[eéèêë]', 'i': '[iîïíì]', 'o': '[oôöóòõ]',
-        'u': '[uùûüú]', 'c': '[cç]', 'n': '[nñ]', 'y': '[yÿý]'
-      };
       const low = c.toLowerCase();
       return charMap[low] || low.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }).join('');
     try {
-      const regex = new RegExp(`(${pattern})`, 'gi');
-      escaped = escaped.replace(regex, '<mark style="background:#fef08a; color:#1e293b; padding:1px 3px; border-radius:3px; font-weight:bold;">$1</mark>');
+      const regex = new RegExp(pattern, 'gi');
+      let match;
+      while ((match = regex.exec(raw)) !== null) {
+        if (match[0].length === 0) {
+          regex.lastIndex++;
+          continue;
+        }
+        ranges.push([match.index, match.index + match[0].length]);
+      }
     } catch(e) {}
   }
-  return escaped;
+
+  if (ranges.length === 0) return esc(raw);
+
+  ranges.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const merged = [ranges[0]];
+  for (let i = 1; i < ranges.length; i++) {
+    const last = merged[merged.length - 1];
+    if (ranges[i][0] <= last[1]) {
+      last[1] = Math.max(last[1], ranges[i][1]);
+    } else {
+      merged.push(ranges[i]);
+    }
+  }
+
+  let out = '';
+  let cursor = 0;
+  for (const [start, end] of merged) {
+    if (start > cursor) out += esc(raw.slice(cursor, start));
+    out += '<mark style="background:#fef08a; color:#1e293b; padding:1px 3px; border-radius:3px; font-weight:bold;">' + esc(raw.slice(start, end)) + '</mark>';
+    cursor = end;
+  }
+  if (cursor < raw.length) out += esc(raw.slice(cursor));
+  return out;
 }
 
 function render(){
@@ -1040,14 +1303,17 @@ function render(){
 
   for (const item of ARCHIVE) {
     const nameWords = item._normWords || [];
+    const phonWords = item._phonWords || [];
     const targetStr = item._normTarget || '';
     
     let matchedTokens = [];
     let exactCount = 0;
     let prefixCount = 0;
     let substringCount = 0;
+    let fuzzyCount = 0;
 
     for (const tok of searchTokens) {
+      const phonTok = phoneticText(tok);
       if (nameWords.some(w => w === tok)) {
         matchedTokens.push(tok);
         exactCount++;
@@ -1057,13 +1323,16 @@ function render(){
       } else if (targetStr.includes(tok)) {
         matchedTokens.push(tok);
         substringCount++;
+      } else if (phonTok.length >= 3 && phonWords.some(pw => pw === phonTok || pw.startsWith(phonTok))) {
+        matchedTokens.push(tok);
+        fuzzyCount++;
       }
     }
 
     const matchCount = matchedTokens.length;
     if (matchCount > 0) {
       const isFullMatch = (matchCount === searchTokens.length) && 
-                          (searchTokens.length === 1 ? exactCount > 0 : substringCount === 0);
+                          (searchTokens.length === 1 ? exactCount > 0 : (substringCount === 0 && fuzzyCount === 0));
 
       matchedList.push({
         item: item,
@@ -1072,6 +1341,7 @@ function render(){
         exactCount: exactCount,
         prefixCount: prefixCount,
         substringCount: substringCount,
+        fuzzyCount: fuzzyCount,
         matchedTokens: matchedTokens
       });
     }
@@ -1089,6 +1359,9 @@ function render(){
     }
     if (a.matchCount !== b.matchCount) {
       return b.matchCount - a.matchCount;
+    }
+    if (a.fuzzyCount !== b.fuzzyCount) {
+      return a.fuzzyCount - b.fuzzyCount;
     }
     if (a.exactCount !== b.exactCount) {
       return b.exactCount - a.exactCount;
@@ -1123,6 +1396,13 @@ function render(){
     `;
   }
   
+  window.currentRenderedPhotos = matchedList.map(x => x.item);
+  window.currentMatchedEntries = matchedList;
+  window.currentSearchTokensCount = searchTokens.length;
+  window.currentPartialMatchesCount = partialMatchesCount;
+  window.currentFullMatchesCount = fullMatchesCount;
+  window.searchShownLimit = 0;
+
   let html = message + `
   <div class="panel" style="padding:0; background:transparent; box-shadow:none; grid-column: 1 / -1;">
     <div class="split-view">
@@ -1131,23 +1411,43 @@ function render(){
         <h3>نتائج البحث (${matchedList.length}):</h3>
       </div>
       <div id="listPane" class="list-pane">
-        <ul style="line-height:1.6; list-style:none; padding:0; margin:0; direction: ltr; text-align: left; font-size:13.5px;">
-  `;
+        <ul id="searchResultsList" style="line-height:1.6; list-style:none; padding:0; margin:0; direction: ltr; text-align: left; font-size:13.5px;"></ul>
+        <button type="button" id="loadMoreSearchBtn" class="load-more-btn" style="display:none;" onclick="window.appendSearchResultsBatch(150)"></button>
+      </div>
+      <div id="imageViewer" class="viewer-pane">
+        <h3 style="color: #999;">👈 اضغط على اسم من القائمة الجانبية لعرض الصورة هنا</h3>
+      </div>
+  </div></div>`;
   
-  window.currentRenderedPhotos = matchedList.map(x => x.item);
-  let hasShownPartialSeparator = false;
-  const approvedCommentsCountMap = window.getApprovedCommentsCountMap();
+  document.querySelector('main').style.maxWidth = '95%';
+  results.innerHTML = html;
+  window.hasShownPartialSeparator = false;
+  window.appendSearchResultsBatch(150);
+}
 
-  matchedList.forEach((entry, i) => {
+window.appendSearchResultsBatch = function(batchSize = 150) {
+  const listEl = document.getElementById('searchResultsList');
+  const moreBtn = document.getElementById('loadMoreSearchBtn');
+  const matchedList = window.currentMatchedEntries || [];
+  if (!listEl) return;
+
+  const start = window.searchShownLimit || 0;
+  const end = Math.min(start + batchSize, matchedList.length);
+  const fullMatchesCount = window.currentFullMatchesCount || 0;
+  const partialMatchesCount = window.currentPartialMatchesCount || 0;
+  const tokensLen = window.currentSearchTokensCount || 1;
+  let chunkHtml = '';
+
+  for (let i = start; i < end; i++) {
+    const entry = matchedList[i];
     const x = entry.item;
     const isFull = entry.isFullMatch;
     const dispRaw = x.name + (x.arabic_name ? ' - ' + x.arabic_name : '');
     const highlightedName = highlightMatches(dispRaw, entry.matchedTokens);
 
-
-    if (fullMatchesCount > 0 && !isFull && !hasShownPartialSeparator) {
-      hasShownPartialSeparator = true;
-      html += `
+    if (fullMatchesCount > 0 && !isFull && !window.hasShownPartialSeparator) {
+      window.hasShownPartialSeparator = true;
+      chunkHtml += `
         <li style="margin: 14px 0 8px 0; padding: 6px 12px; background: #f8fafc; border-radius: 8px; font-size: 12px; font-weight: bold; color: #64748b; text-align: right; direction: rtl; border: 1px dashed #cbd5e1;">
           ⬇️ نتائج تطابق جزئي (${partialMatchesCount} تشابه في الاسم أو اللقب):
         </li>
@@ -1166,14 +1466,17 @@ function render(){
       `;
     } else {
       itemStyle = 'background: #ffffff; border: 1px solid #f1f5f9; border-left: 4px solid #cbd5e1; border-radius: 8px; padding: 9px 12px; margin-bottom: 6px; transition: all 0.2s ease;';
+      const labelText = entry.fuzzyCount > 0 && entry.exactCount === 0 && entry.prefixCount === 0 && entry.substringCount === 0
+        ? 'تطابق إملائي تقريبي'
+        : (tokensLen > 1 ? `تطابق جزئي (${entry.matchCount}/${tokensLen})` : 'تطابق جزئي');
       badgeHtml = `
         <span style="background: #f1f5f9; color: #64748b; border: 1px solid #e2e8f0; font-size: 11px; padding: 2px 7px; border-radius: 12px; white-space: nowrap; margin-left: 8px;">
-          ${searchTokens.length > 1 ? `تطابق جزئي (${entry.matchCount}/${searchTokens.length})` : 'تطابق جزئي'}
+          ${labelText}
         </span>
       `;
     }
 
-    html += `
+    chunkHtml += `
       <li style="${itemStyle}">
         <div style="display:flex; justify-content:space-between; align-items:center; width:100%; gap:8px;">
           <a href="#" style="color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:6px; flex:1; min-width:0; font-size:14px;" 
@@ -1185,21 +1488,36 @@ function render(){
           </div>
         </div>
       </li>`;
-  });
-  
-  html += `</ul></div>
-      <div id="imageViewer" class="viewer-pane">
-        <h3 style="color: #999;">👈 اضغط على اسم من القائمة الجانبية لعرض الصورة هنا</h3>
-      </div>
-  </div></div>`;
-  
-  document.querySelector('main').style.maxWidth = '95%';
-  results.innerHTML = html;
-}
+  }
+
+  listEl.insertAdjacentHTML('beforeend', chunkHtml);
+  window.searchShownLimit = end;
+
+  if (moreBtn) {
+    const remaining = matchedList.length - end;
+    if (remaining > 0) {
+      moreBtn.style.display = 'block';
+      moreBtn.textContent = `عرض المزيد من النتائج (متبقي ${remaining})`;
+    } else {
+      moreBtn.style.display = 'none';
+    }
+  }
+};
 
 let searchDebounceTimer = null;
 const filterFn = function() {
-  this.value = this.value.replace(/[^a-zA-ZÀ-ÿ\s\-']/g, ''); 
+  const invalidRegex = /[^a-zA-ZÀ-ÿ\s\-']/g;
+  const warning = document.getElementById('langWarning');
+  if (invalidRegex.test(this.value)) {
+    if (warning) {
+      warning.style.display = 'block';
+      clearTimeout(window.warningTimeout);
+      window.warningTimeout = setTimeout(() => {
+        warning.style.display = 'none';
+      }, 3000);
+    }
+    this.value = this.value.replace(invalidRegex, '');
+  }
   if (searchInput.value.trim()) {
     document.getElementById('showAllBtn').style.display = 'none';
   } else {
@@ -1209,7 +1527,44 @@ const filterFn = function() {
   clearTimeout(searchDebounceTimer);
   searchDebounceTimer = setTimeout(render, 80);
 };
-searchInput.oninput=filterFn;render();
+searchInput.oninput = filterFn;
+
+// Handle initial ?q= or ?person= URL parameters
+(function handleInitialUrlParams() {
+  initArchiveIndex();
+  const params = new URLSearchParams(window.location.search);
+  const personParam = (params.get('person') || '').trim();
+  const qParam = (params.get('q') || '').trim();
+
+  if (personParam) {
+    const cleanPerson = personParam.replace(/[^a-zA-ZÀ-ÿ\s\-']/g, '');
+    searchInput.value = cleanPerson || personParam;
+    document.getElementById('showAllBtn').style.display = 'none';
+    render();
+    const targetNorm = normalizeText(personParam);
+    const idx = (window.currentRenderedPhotos || []).findIndex(item => normalizeText(item.name) === targetNorm);
+    if (idx >= 0) {
+      window.showPhotoFromSearch(idx);
+    } else if (window.currentRenderedPhotos && window.currentRenderedPhotos.length > 0) {
+      window.showPhotoFromSearch(0);
+    } else {
+      const direct = ARCHIVE.find(item => normalizeText(item.name) === targetNorm);
+      if (direct) {
+        const dispName = direct.name + (direct.arabic_name ? ' - ' + direct.arabic_name : '');
+        const imgs = (direct.images && direct.images.length > 0) ? direct.images : [direct.image];
+        window.showInViewer(imgs.join('|||'), dispName, direct.name, 0, direct.name);
+      }
+    }
+  } else if (qParam) {
+    searchInput.value = qParam.replace(/[^a-zA-ZÀ-ÿ\s\-']/g, '');
+    if (searchInput.value.trim()) {
+      document.getElementById('showAllBtn').style.display = 'none';
+    }
+    render();
+  } else {
+    render();
+  }
+})();
 
 searchInput.addEventListener('keydown', function(e) {
   if (e.key === 'Enter') {
@@ -1218,33 +1573,45 @@ searchInput.addEventListener('keydown', function(e) {
   }
 });
 
-document.getElementById('showAllBtn').onclick = () => {
-  searchInput.value = '';
-  document.getElementById('searchPanel').style.display = 'none'; // Hide search panel
-  const headerElem = document.querySelector('header');
-  if (headerElem) headerElem.classList.add('header-small'); // Shrink header
-  count.textContent = `عرض ${ARCHIVE.length} من ${ARCHIVE.length} صورة`;
-  
-  let html = `
-  <div class="panel" style="padding:0; background:transparent; box-shadow:none; grid-column: 1 / -1;">
-    <div class="split-view">
-      
-      <!-- List Pane (Right in RTL) -->
-      <div class="list-header">
-          <h3>القائمة الكاملة للأسماء:</h3>
-          <button onclick="document.getElementById('searchPanel').style.display='block'; render();">🔙 رجوع للبحث</button>
-        </div>
-      <div id="listPane" class="list-pane">
-        <ul style="line-height:2.2; list-style:none; padding:0; margin:0; direction: ltr; text-align: left; font-size:13.5px;">
-  `;
-  
-  let sortedArchive = [...ARCHIVE].sort((c, d) => (c.name || '').localeCompare(d.name || '', 'fr'));
-  window.currentAllPhotos = sortedArchive;
-  const approvedCommentsCountMap = window.getApprovedCommentsCountMap();
+window.activeAllLetter = 'ALL';
+window.allShownLimit = 0;
 
-  sortedArchive.forEach((x, i) => {
+window.filterAllByLetter = function(letter) {
+  window.activeAllLetter = letter;
+  document.querySelectorAll('.az-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.letter === letter);
+  });
+  const sortedArchive = window.fullSortedArchive || [];
+  const filtered = letter === 'ALL'
+    ? sortedArchive
+    : sortedArchive.filter(x => x._firstLetter === letter);
+  window.currentAllPhotos = filtered;
+  window.allShownLimit = 0;
+  const listEl = document.getElementById('allNamesList');
+  if (listEl) listEl.innerHTML = '';
+  const headerTitle = document.getElementById('allListTitle');
+  if (headerTitle) {
+    headerTitle.textContent = letter === 'ALL'
+      ? `القائمة الكاملة للأسماء (${filtered.length}):`
+      : `الأسماء بحرف ${letter} (${filtered.length}):`;
+  }
+  window.appendAllNamesBatch(100);
+};
+
+window.appendAllNamesBatch = function(batchSize = 100) {
+  const listEl = document.getElementById('allNamesList');
+  const moreBtn = document.getElementById('loadMoreAllBtn');
+  const items = window.currentAllPhotos || [];
+  if (!listEl) return;
+
+  const start = window.allShownLimit || 0;
+  const end = Math.min(start + batchSize, items.length);
+  let chunkHtml = '';
+
+  for (let i = start; i < end; i++) {
+    const x = items[i];
     const dispName = esc(x.name) + (x.arabic_name ? ' - ' + esc(x.arabic_name) : '');
-    html += `
+    chunkHtml += `
       <li style="border-bottom: 1px solid #f1f3f5; padding: 7px 0; transition: 0.2s;">
         <div style="display:flex; justify-content:space-between; align-items:center; width:100%; gap:8px;">
           <a href="#" style="color:var(--ink); text-decoration:none; font-weight:600; font-size:14px; display:flex; align-items:center; gap:6px; flex:1; min-width:0;" 
@@ -1253,41 +1620,62 @@ document.getElementById('showAllBtn').onclick = () => {
           </a>
         </div>
       </li>`;
-  });
+  }
+
+  listEl.insertAdjacentHTML('beforeend', chunkHtml);
+  window.allShownLimit = end;
+
+  if (moreBtn) {
+    const remaining = items.length - end;
+    if (remaining > 0) {
+      moreBtn.style.display = 'block';
+      moreBtn.textContent = `عرض المزيد من الأسماء (متبقي ${remaining})`;
+    } else {
+      moreBtn.style.display = 'none';
+    }
+  }
+};
+
+document.getElementById('showAllBtn').onclick = () => {
+  initArchiveIndex();
+  searchInput.value = '';
+  document.getElementById('searchPanel').style.display = 'none'; // Hide search panel
+  const headerElem = document.querySelector('header');
+  if (headerElem) headerElem.classList.add('header-small'); // Shrink header
+  count.textContent = `عرض ${ARCHIVE.length} من ${ARCHIVE.length} صورة`;
+
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const azButtonsHtml = `<button type="button" class="az-btn active" data-letter="ALL" onclick="window.filterAllByLetter('ALL')">الكل</button>` +
+    letters.map(l => `<button type="button" class="az-btn" data-letter="${l}" onclick="window.filterAllByLetter('${l}')">${l}</button>`).join('');
   
-  html += `</ul></div>
+  let html = `
+  <div class="panel" style="padding:0; background:transparent; box-shadow:none; grid-column: 1 / -1;">
+    <div class="split-view">
+      
+      <!-- List Pane (Right in RTL) -->
+      <div class="list-header">
+          <h3 id="allListTitle">القائمة الكاملة للأسماء (${ARCHIVE.length}):</h3>
+          <button onclick="document.getElementById('searchPanel').style.display='block'; render();">🔙 رجوع للبحث</button>
+        </div>
+      <div id="listPane" class="list-pane">
+        <div class="az-bar">${azButtonsHtml}</div>
+        <ul id="allNamesList" style="line-height:2.2; list-style:none; padding:0; margin:0; direction: ltr; text-align: left; font-size:13.5px;"></ul>
+        <button type="button" id="loadMoreAllBtn" class="load-more-btn" style="display:none;" onclick="window.appendAllNamesBatch(100)"></button>
+      </div>
       <!-- Viewer Pane (Left in RTL) -->
       <div id="imageViewer" class="viewer-pane">
         <h3 style="color: #999;">👈 اضغط على اسم من القائمة الجانبية لعرض الصورة هنا</h3>
       </div>
   </div></div>`;
   
+  let sortedArchive = [...ARCHIVE].sort((c, d) => (c.name || '').localeCompare(d.name || '', 'fr'));
+  window.fullSortedArchive = sortedArchive;
+  window.currentAllPhotos = sortedArchive;
+  
   document.querySelector('main').style.maxWidth = '95%';
   results.innerHTML = html;
+  window.filterAllByLetter('ALL');
 };
-</script>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    const sInput = document.getElementById('searchInput');
-    const warning = document.getElementById('langWarning');
-    
-    function validateInput(e) {
-        const input = e.target;
-        const invalidRegex = /[^a-zA-ZÀ-ÿ\s\-']/g;
-        
-        if (invalidRegex.test(input.value)) {
-            warning.style.display = 'block';
-            input.value = input.value.replace(invalidRegex, '');
-            
-            clearTimeout(window.warningTimeout);
-            window.warningTimeout = setTimeout(() => {
-                warning.style.display = 'none';
-            }, 3000);
-        }
-    }
-    if (sInput) sInput.addEventListener('input', validateInput);
-});
 </script>
 
 <script>
