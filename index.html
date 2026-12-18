@@ -648,7 +648,7 @@ footer strong {
       <div>
         <div class="card-badge">
           <span>📁</span>
-          <span id="photosCountBadge">2.074 صورة متوفرة</span>
+          <span id="photosCountBadge">2.071 صورة متوفرة</span>
         </div>
         <div class="card-cta-btn">
           <span>🔍 البحث في أرشيف الصور</span>
@@ -698,7 +698,7 @@ footer strong {
 <script src="photos_data.js" defer></script>
 <script>
 function updateAllLiveCounts() {
-  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2074;
+  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2071;
 
   const photosBadge = document.getElementById('photosCountBadge');
   if (photosBadge) photosBadge.textContent = photoCount.toLocaleString('ar-DZ') + ' صورة متوفرة';
