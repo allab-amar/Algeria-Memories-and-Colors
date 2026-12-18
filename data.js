@@ -6,18 +6,6 @@ const ARCHIVE = [
     "place": ""
   },
   {
-    "name": "ABAINIA Lakhdare",
-    "image": "",
-    "year": "",
-    "place": ""
-  },
-  {
-    "name": "ABANE Abdelkader",
-    "image": "images/img_1788605168161_1.jpg",
-    "year": "",
-    "place": ""
-  },
-  {
     "name": "ABBAB Hamidou",
     "image": "images/img_1788605168230_2.jpg",
     "year": "",
