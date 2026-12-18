@@ -568,9 +568,6 @@ window.renderViewerPage = function() {
     const approvedComments = window.getApprovedCommentsForPerson(personName);
     const approvedCount = approvedComments.length;
     const commentsHtml = window.renderCommentsSectionHtml(personName);
-    const extMatch = String(img || '').match(/\.([a-zA-Z0-9]+)(?:$|\?)/);
-    const fileExt = extMatch ? extMatch[1].toLowerCase() : 'jpg';
-    const downloadFile = `${dn}.${fileExt}`;
     
     let html = `
       <div style="width:100%; text-align:center;">
@@ -582,7 +579,7 @@ window.renderViewerPage = function() {
           <button type="button" onclick="window.openLightboxCurrent()" class="viewer-btn-action btn-zoom-action" title="تكبير الصورة">
             👁️ <span class="action-btn-text">تكبير الصورة</span>
           </button>
-          <button type="button" onclick="window.forceDownload(event, '${esc(img)}', '${esc(downloadFile)}')" class="viewer-btn-action btn-download-action" title="تحميل الصورة">
+          <button type="button" onclick="window.downloadCurrentPhoto()" class="viewer-btn-action btn-download-action" title="تحميل الصورة">
             ⬇️ <span class="action-btn-text">تحميل</span>
           </button>
           <button type="button" onclick="window.copyCurrentPhotoLink(this)" class="viewer-btn-action btn-share-action" title="نسخ رابط مباشر لهذه الصورة">
@@ -1682,8 +1679,68 @@ document.getElementById('showAllBtn').onclick = () => {
 </script>
 
 <script>
+window.downloadCurrentPhoto = async function() {
+    const imgs = window.currentViewerImages || [];
+    const idx = window.currentViewerIndex || 0;
+    const url = imgs[idx];
+    if (!url) return;
+
+    const baseName = (window.currentViewerDownloadName || 'photo') + (imgs.length > 1 ? `_page_${idx + 1}` : '');
+    const extMatch = String(url).match(/\.([a-zA-Z0-9]+)(?:$|\?)/);
+    const ext = extMatch ? extMatch[1].toLowerCase() : 'jpg';
+    const safeName = baseName.replace(/[\\/:*?"<>|]/g, '_') + '.' + ext;
+
+    const ua = navigator.userAgent || '';
+    const isInApp = /FBAN|FBAV|FB_IAB|Messenger|Instagram/i.test(ua);
+    const isIOS = /iPad|iPhone|iPod/i.test(ua);
+
+    if (isInApp) {
+        try {
+            const res = await fetch(url);
+            const blob = await res.blob();
+            const file = new File([blob], safeName, { type: blob.type || 'image/jpeg' });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                await navigator.share({ files: [file], title: safeName });
+                return;
+            }
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+        alert("متصفح مسنجر/فيسبوك يمنع التحميل المباشر. لحفظ الصورة: اضغط مطولاً على الصورة واختر (حفظ الصورة)، أو اضغط على النقاط (⋯) في الأعلى واختر (الفتح في المتصفح).");
+        window.openLightbox(url);
+        return;
+    }
+
+    if (isIOS) {
+        try {
+            const res = await fetch(url);
+            const blob = await res.blob();
+            const file = new File([blob], safeName, { type: blob.type || 'image/jpeg' });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                await navigator.share({ files: [file], title: safeName });
+                return;
+            }
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+    }
+
+    if (window.location.protocol !== 'file:') {
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = safeName;
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        return;
+    }
+
+    window.forceDownload(null, url, safeName);
+};
+
 window.forceDownload = function(e, url, filename) {
-    e.preventDefault();
+    if (e && e.preventDefault) e.preventDefault();
     fetch(url)
       .then(response => response.blob())
       .then(blob => {
@@ -1694,10 +1751,10 @@ window.forceDownload = function(e, url, filename) {
         document.body.appendChild(a);
         a.click();
         a.remove();
-        URL.revokeObjectURL(blobUrl);
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
       })
       .catch(err => {
-        alert("يبدو أن متصفحك يمنع التحميل المباشر للملفات المحلية للأمان. الرجاء الضغط بزر الماوس الأيمن على الصورة واختيار 'حفظ الصورة باسم' (Save image as).");
+        alert("يبدو أن متصفحك يمنع التحميل المباشر. اضغط مطولاً على الصورة (في الهاتف) أو بزر الفأرة الأيمن واختر 'حفظ الصورة'.");
         window.open(url, '_blank');
       });
 };
