@@ -1524,6 +1524,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BELAIDI dit OUMERI",
+    "image": "images/img_1798230808474_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BELAIDI Rabah",
     "image": "images/img_1788530084562_3.jpg",
     "year": "",
@@ -6765,6 +6771,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HADJ ALI Arezki",
+    "image": "images/img_1798230884705_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "HADJ Ben Mohamed",
     "image": "images/img_1788717984090_28.jpg",
     "year": "",
@@ -10107,6 +10119,24 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "RABAH",
+    "image": "images/img_1798230610028_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RABAH",
+    "image": "images/img_1798230719765_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RABAH",
+    "image": "images/img_1798230748020_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "RABAHIE Hasséne",
     "image": "images/img_1788530086063_22.jpg",
     "year": "",
@@ -11658,6 +11688,12 @@ const ARCHIVE = [
   {
     "name": "TOUBAL Chérif",
     "image": "images/img_1789580820336_63.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Toudji Mourad",
+    "image": "images/img_1798230852471_0.jpg",
     "year": "",
     "place": ""
   },
