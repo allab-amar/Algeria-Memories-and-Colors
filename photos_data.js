@@ -5434,6 +5434,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "djebari  meziane",
+    "image": "images/img_1798232647590_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "DJEBOUR Senouci",
     "image": "images/img_1788690244008_52.jpg",
     "year": "",
