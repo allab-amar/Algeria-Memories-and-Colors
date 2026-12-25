@@ -646,9 +646,11 @@ footer strong {
         </p>
       </div>
       <div>
-        <div class="card-badge">
+        <div class="card-badge" style="display:inline-flex; align-items:center; flex-wrap:wrap; gap:8px;">
           <span>📁</span>
-          <span id="photosCountBadge">2.071 صورة متوفرة</span>
+          <span id="photosCountBadge">2.077 صورة متوفرة</span>
+          <span style="opacity:0.4;">|</span>
+          <span id="lastUpdateBadge" style="font-size:13px; opacity:0.9;">🕒 آخر تحديث: 25/12/2026</span>
         </div>
         <div class="card-cta-btn">
           <span>🔍 البحث في أرشيف الصور</span>
@@ -695,10 +697,10 @@ footer strong {
 </footer>
 
 <!-- Load Data and Populate Live Counts -->
-<script src="photos_data.js" defer></script>
+<script src="photos_data.js?v=2077" defer></script>
 <script>
 function updateAllLiveCounts() {
-  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2071;
+  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2077;
 
   const photosBadge = document.getElementById('photosCountBadge');
   if (photosBadge) photosBadge.textContent = photoCount.toLocaleString('ar-DZ') + ' صورة متوفرة';
