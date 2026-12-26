@@ -39,5 +39,18 @@ window.COMMENTS_ARCHIVE = [
    "date": "2026-12-26",
    "formattedDate": "décembre 2026",
    "createdAt": 1798277588828
-}
+  },
+  {
+   "id": "comm_1798277261841_tbd3x",
+   "photoName": "MERZOUK ABDELKADER",
+   "authorName": "Fatma Merzouk",
+   "authorEmail": "merzouk.fatma04@gmail.com",
+   "relation": "إبن عم",
+   "source": "شهادة الأخ",
+   "text": "لست متأكدة من الصورة لكن تم قتله من طرف الاستعمار الفرنسي ولم يعثر على جثته إلى اليوم ويحمل اسمه شارع في بلدية تادمايت مسقط رأسه",
+   "status": "approved",
+   "date": "2026-12-26",
+   "formattedDate": "décembre 2026",
+   "createdAt": 1798277261845
+  }
  ];
