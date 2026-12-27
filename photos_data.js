@@ -360,6 +360,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "AGGOUN CHERIF  MOHAMED",
+    "image": "images/img_1798382937751_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "AGGUINI AMAR",
     "image": "images/img_1788605172034_60.jpg",
     "year": "",
@@ -1404,6 +1410,18 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BEDGHIO LACHMISSI BEGACEM",
+    "image": "images/img_1798382758202_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BEDGHIOU LACHMISSI",
+    "image": "images/img_1798383205863_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BEGHEZZAL KHLEF",
     "image": "images/img_1788616771328_35.jpg",
     "year": "",
@@ -1598,6 +1616,12 @@ const ARCHIVE = [
   {
     "name": "BELEBKA Miloud.",
     "image": "images/img_1788616773000_60.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BELFADEL   BERKANE BEN SALAH",
+    "image": "images/img_1798382615201_0.jpg",
     "year": "",
     "place": ""
   },
@@ -2012,6 +2036,12 @@ const ARCHIVE = [
   {
     "name": "BEN MIMOUN Ahmed",
     "image": "images/img_1788616778350_129.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BEN NADJI  AHMED BEN CHERIF",
+    "image": "images/img_1798382995462_0.jpg",
     "year": "",
     "place": ""
   },
@@ -3632,6 +3662,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BOUHALALA AHMED",
+    "image": "images/img_1798383035112_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BOUHALI Amar",
     "image": "images/img_1788616795803_370.jpg",
     "year": "",
@@ -3676,6 +3712,12 @@ const ARCHIVE = [
   {
     "name": "BOUHOUCHE Mohamed",
     "image": "images/img_1788616796266_377.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BOUHOUNE SAID BEN MOHAMED",
+    "image": "images/img_1798382671183_0.jpg",
     "year": "",
     "place": ""
   },
@@ -4187,6 +4229,12 @@ const ARCHIVE = [
   {
     "name": "BOUROUMANA Ahcène",
     "image": "images/img_1788616802158_453.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BOUSADA  BACHIR BELGACEM",
+    "image": "images/img_1798382540291_0.jpg",
     "year": "",
     "place": ""
   },
@@ -7531,6 +7579,18 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HOGGAS DJRIDI",
+    "image": "images/img_1798382473517_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "HOGGAS LOUARDI  AMAR",
+    "image": "images/img_1798383131867_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "HOHAMED Ben Mimoun",
     "image": "images/img_1788717991158_137.jpg",
     "year": "",
@@ -9809,6 +9869,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "MOKNANE BELGACEM AYACHE",
+    "image": "images/img_1798383169368_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MOKRANI  SAIAH",
     "image": "images/img_1789325390546_205.jpg",
     "year": "",
@@ -10211,6 +10277,12 @@ const ARCHIVE = [
   {
     "name": "RAFFA Abdolmadjid",
     "image": "images/img_1788887185843_11.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RAGHAY  AISSA AHMED",
+    "image": "images/img_1798382872603_0.jpg",
     "year": "",
     "place": ""
   },
