@@ -1152,6 +1152,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "AYEB   MADANI  BEN MOHAMED",
+    "image": "images/img_1798384439708_0.jpg",
+    "year": "1925",
+    "place": "دوار نسيغة كان مقيما بطريق عين البيضاء ابان الثورة"
+  },
+  {
     "name": "AYECHE SMAINE",
     "image": "images/img_1788605180683_184.jpg",
     "year": "",
@@ -7483,6 +7489,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HAZIL HADEF BEN MOHAMED  MECHTA OULED HEDADA  OULED MAKHLOUF",
+    "image": "images/img_1798384257484_0.jpg",
+    "year": "1920",
+    "place": "TAMZA KHENCHELA"
+  },
+  {
     "name": "HELLAL Amar",
     "image": "images/img_1788717990180_122.jpg",
     "year": "",
@@ -7589,6 +7601,12 @@ const ARCHIVE = [
     "image": "images/img_1798383131867_0.jpg",
     "year": "",
     "place": ""
+  },
+  {
+    "name": "HOGGAS MOHAMED BEN BOUGUERRA 1910 OULED BOUDERHEM",
+    "image": "images/img_1798384093061_0.jpg",
+    "year": "",
+    "place": "مشتة اولاد عبد الرحمن  دولار بودرهم  الحامة خنشلة"
   },
   {
     "name": "HOHAMED Ben Mimoun",
@@ -10110,6 +10128,12 @@ const ARCHIVE = [
     "name": "NEZAR Mohamed",
     "image": "images/NEZAR Mohamed..jpg",
     "keywords": "nezar mohamed"
+  },
+  {
+    "name": "NEZZAR MANAA  BEN BOUHA BEN BOUDJEMAA ET DE NEZZAR FATMA",
+    "image": "images/img_1798383941591_0.jpg",
+    "year": "1929",
+    "place": "OULED MEHANIA REMILA KHENCHELA"
   },
   {
     "name": "NOUALA KADDOUR",
