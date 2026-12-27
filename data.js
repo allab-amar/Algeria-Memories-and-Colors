@@ -6,6 +6,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "ABANE Abdelkader",
+    "image": "images/img_1788605168161_1.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "ABBAB Hamidou",
     "image": "images/img_1788605168230_2.jpg",
     "year": "",
@@ -354,6 +360,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "AGGOUN CHERIF  MOHAMED",
+    "image": "images/img_1798382937751_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "AGGUINI AMAR",
     "image": "images/img_1788605172034_60.jpg",
     "year": "",
@@ -576,6 +588,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Ali Rabia",
+    "image": "images/img_1789501305006_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "ALI RACHEDI Mahmoud",
     "image": "images/img_1788605174489_94.jpg",
     "year": "",
@@ -656,6 +674,12 @@ const ARCHIVE = [
   {
     "name": "ALLOUI HANUDA",
     "image": "images/img_1788605175415_108.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "alloui saad",
+    "image": "images/img_1789322620650_21.jpg",
     "year": "",
     "place": ""
   },
@@ -900,6 +924,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Antouri dit Antri Laaradj BEN  Larbi ould Boualem",
+    "image": "images/img_1798385779640_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "AOUADI  Zab",
     "image": "images/img_1788605178336_148.jpg",
     "year": "",
@@ -1126,6 +1156,12 @@ const ARCHIVE = [
     "image": "images/img_1788605180621_183.jpg",
     "year": "",
     "place": ""
+  },
+  {
+    "name": "AYEB   MADANI  BEN MOHAMED",
+    "image": "images/img_1798384439708_0.jpg",
+    "year": "1925",
+    "place": "دوار نسيغة كان مقيما بطريق عين البيضاء ابان الثورة"
   },
   {
     "name": "AYECHE SMAINE",
@@ -1386,6 +1422,18 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BEDGHIO LACHMISSI BEGACEM",
+    "image": "images/img_1798382758202_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BEDGHIOU LACHMISSI",
+    "image": "images/img_1798383205863_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BEGHEZZAL KHLEF",
     "image": "images/img_1788616771328_35.jpg",
     "year": "",
@@ -1494,8 +1542,20 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BELAID Benyahia",
+    "image": "images/img_1789501353731_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BELAID Hamidou",
     "image": "images/img_1788616772355_50.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BELAIDI dit OUMERI",
+    "image": "images/img_1798230808474_0.jpg",
     "year": "",
     "place": ""
   },
@@ -1520,6 +1580,12 @@ const ARCHIVE = [
   {
     "name": "BELALIA Khaled",
     "image": "images/img_1788616772546_53.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BELALMI  AHMED",
+    "image": "images/img_1789322619596_7.jpg",
     "year": "",
     "place": ""
   },
@@ -1562,6 +1628,12 @@ const ARCHIVE = [
   {
     "name": "BELEBKA Miloud.",
     "image": "images/img_1788616773000_60.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BELFADEL   BERKANE BEN SALAH",
+    "image": "images/img_1798382615201_0.jpg",
     "year": "",
     "place": ""
   },
@@ -1980,6 +2052,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BEN NADJI  AHMED BEN CHERIF",
+    "image": "images/img_1798382995462_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BEN NOUDANE DAOUIA",
     "image": "images/img_1788616778414_130.jpg",
     "year": "",
@@ -2150,6 +2228,12 @@ const ARCHIVE = [
   {
     "name": "BENALI Laid",
     "image": "images/img_1788616780078_155.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Benallal Adda ben Belkacem",
+    "image": "images/img_1798386521347_0.jpg",
     "year": "",
     "place": ""
   },
@@ -2802,6 +2886,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BERARMA SEGHIR",
+    "image": "images/img_1789322620374_16.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BERCHI  ABID",
     "image": "images/img_1788616788284_256.jpg",
     "year": "",
@@ -3032,7 +3122,7 @@ const ARCHIVE = [
   },
   {
     "name": "BOUADILA Tlidjanee",
-    "image": "images/img_1788616790533_290.jpg",
+    "image": "images/img_1789580820620_68.jpg",
     "year": "",
     "place": ""
   },
@@ -3210,6 +3300,12 @@ const ARCHIVE = [
   {
     "name": "BOUCHAMA Amar",
     "image": "images/img_1788616792312_317.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BOUCHAREB   Abdellaziz",
+    "image": "images/img_1789501195121_0.jpg",
     "year": "",
     "place": ""
   },
@@ -3438,6 +3534,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BOUFETAH Arezki",
+    "image": "images/img_1789501235635_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BOUFRIT MOSTAFA",
     "image": "images/img_1788887453171_1.jpg",
     "year": "",
@@ -3578,6 +3680,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BOUHALALA AHMED",
+    "image": "images/img_1798383035112_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BOUHALI Amar",
     "image": "images/img_1788616795803_370.jpg",
     "year": "",
@@ -3622,6 +3730,12 @@ const ARCHIVE = [
   {
     "name": "BOUHOUCHE Mohamed",
     "image": "images/img_1788616796266_377.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "BOUHOUNE SAID BEN MOHAMED",
+    "image": "images/img_1798382671183_0.jpg",
     "year": "",
     "place": ""
   },
@@ -4137,6 +4251,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "BOUSADA  BACHIR BELGACEM",
+    "image": "images/img_1798382540291_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BOUSAHA Mohamed",
     "image": "images/img_1788616802224_454.jpg",
     "year": "",
@@ -4270,6 +4390,12 @@ const ARCHIVE = [
     "image": "images/img_1788616803583_474.jpg",
     "year": "",
     "place": ""
+  },
+  {
+    "name": "Bouzboudja Fatima BENT    Abdou (Sabria)",
+    "image": "images/img_1798385839698_0.jpg",
+    "year": "17 aout 1936",
+    "place": "Mostaganem"
   },
   {
     "name": "BOUZELMATE El-Haddi",
@@ -4544,6 +4670,12 @@ const ARCHIVE = [
   {
     "name": "CHABOURI Amar",
     "image": "images/img_1788640298640_10.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Chadli Djilali ben Boudebissa",
+    "image": "images/img_1798386503001_0.jpg",
     "year": "",
     "place": ""
   },
@@ -4947,6 +5079,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "CHIBANE MOHAMED",
+    "image": "images/img_1789322619693_8.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "CHIBANI  Idir",
     "image": "images/img_1788640302368_70.jpg",
     "year": "",
@@ -4998,6 +5136,12 @@ const ARCHIVE = [
     "name": "CHOUABNA Madjid",
     "image": "images/img_1788640302866_78.jpg",
     "year": "",
+    "place": ""
+  },
+  {
+    "name": "Chouaref Mohamed ben Chennouf",
+    "image": "images/img_1798385696222_0.jpg",
+    "year": "1939",
     "place": ""
   },
   {
@@ -5370,6 +5514,12 @@ const ARCHIVE = [
   {
     "name": "DJATOUT Said.",
     "image": "images/img_1788690243940_51.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "djebari  meziane",
+    "image": "images/img_1798232647590_0.jpg",
     "year": "",
     "place": ""
   },
@@ -5879,6 +6029,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Fedoul Hocine ben Mohamed",
+    "image": "images/img_1798385735607_0.jpg",
+    "year": "1940",
+    "place": ""
+  },
+  {
     "name": "FEKAIRI Djelloul",
     "image": "images/img_1788716462712_13.jpg",
     "year": "",
@@ -6061,6 +6217,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "FRATHIA ABDALLAH",
+    "image": "images/img_1789322620278_15.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "FRATIL Mohamed",
     "image": "images/FRATIL Mohamed..jpg",
     "keywords": "fratil mohamed"
@@ -6090,9 +6252,75 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "GAA Aissa",
+    "image": "images/img_1789321096385_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "GACEM Ali",
     "image": "images/GACEM Ali.jpg",
     "keywords": "gacem ali"
+  },
+  {
+    "name": "GACEM Tayeb",
+    "image": "images/img_1789321096540_2.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GACHI Messaoud",
+    "image": "images/img_1789321096633_3.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GAHAL MHAMED",
+    "image": "images/img_1789321096725_4.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GALFOUT Abdelkader",
+    "image": "images/img_1789321096818_5.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GAOUAOUI  chérif",
+    "image": "images/img_1789321096910_6.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GAOUTIER CLAUDE",
+    "image": "images/img_1789321097007_7.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GATT Ferhat",
+    "image": "images/img_1789321097103_8.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHALMI Mohamed",
+    "image": "images/img_1789321097197_9.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHANEM Fatma",
+    "image": "images/img_1789321097292_10.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHARBI Hamel",
+    "image": "images/img_1789321097387_11.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "GHARBI Mohamed",
@@ -6100,13 +6328,151 @@ const ARCHIVE = [
     "keywords": "gharbi mohamed"
   },
   {
+    "name": "GHAZALI Mohamed",
+    "image": "images/img_1789321097485_13.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "GHEBBI Ali",
     "image": "images/GHEBBI Ali.jpg",
     "keywords": "ghebbi ali"
   },
   {
+    "name": "Ghellal Mahi",
+    "image": "images/img_1789321097575_15.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHEMMIT   Belkacen",
+    "image": "images/img_1789321097665_16.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHEMRI Mansour",
+    "image": "images/img_1789321097757_17.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHERBI Septi",
+    "image": "images/img_1789321097852_18.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHERIB SAID",
+    "image": "images/img_1789321097942_19.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHERNAGUT Boualem",
+    "image": "images/img_1789321098035_20.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHERUDLI Messaoud",
+    "image": "images/img_1789321098129_21.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHEZAILI  AMAR",
+    "image": "images/img_1789321098225_22.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHEZALI AbdelkadeR",
+    "image": "images/img_1789321098318_23.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHIAT Amar",
+    "image": "images/img_1789321098413_24.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHIMOUZ Ahmed",
+    "image": "images/img_1789321098511_25.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHLABI MOHAMED",
+    "image": "images/img_1789321098606_26.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHMRI  MANSOUR",
+    "image": "images/img_1789321098697_27.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHOBRINI MOHAMED",
+    "image": "images/img_1789321098790_28.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHOTI AHMED",
+    "image": "images/img_1789321098884_29.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHOUTI Abdelghani",
+    "image": "images/img_1789321098984_30.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHOZLANI  ATHMEN",
+    "image": "images/img_1789321099081_31.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHOZLANI Rachid",
+    "image": "images/img_1789321099177_32.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "GHRAIRIA Rabah",
-    "image": "images/img_1788530084948_8.jpg",
+    "image": "images/img_1789321099270_33.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GHROUD MohameD",
+    "image": "images/img_1789321099362_34.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GOUASMI Abdelkader",
+    "image": "images/img_1789321099457_35.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GOUASMI AHMED",
+    "image": "images/img_1789321099550_36.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GOUMRI Mohamod",
+    "image": "images/img_1789321099641_37.jpg",
     "year": "",
     "place": ""
   },
@@ -6116,14 +6482,194 @@ const ARCHIVE = [
     "keywords": "gousmi ali"
   },
   {
+    "name": "GOUTTA LAKHDAR",
+    "image": "images/img_1789321099735_39.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GOUTTA Lakhdar_1",
+    "image": "images/img_1789321099827_40.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GRAIRI snani",
+    "image": "images/img_1789321099921_41.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "GRINE Mohamed",
     "image": "images/GRINE Mohamed..jpg",
     "keywords": "grine mohamed"
   },
   {
+    "name": "GUARGAZI Guargazi",
+    "image": "images/img_1789321100015_43.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUDJET MOHAMED",
+    "image": "images/img_1789321100108_44.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEBAILIA Abdelkader",
+    "image": "images/img_1789321100198_45.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUECHI Abdallah",
+    "image": "images/img_1789321100288_46.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUECHI Amar.",
+    "image": "images/img_1789321100374_47.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUECHI Larbi.",
+    "image": "images/img_1789321100480_48.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "GUECHI Mohamed",
     "image": "images/GUECHI Mohamed..jpg",
     "keywords": "guechi mohamed"
+  },
+  {
+    "name": "GUECRi  MOHAMED",
+    "image": "images/img_1789321100573_50.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEDIRI Ahmed",
+    "image": "images/img_1789321100665_51.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEDOUAR Hocine",
+    "image": "images/img_1789321100756_52.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEFFAL Ahmed",
+    "image": "images/img_1789321100845_53.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUELLAL Chérif",
+    "image": "images/img_1789321100938_54.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUELLATI Mohamed",
+    "image": "images/img_1789321101026_55.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEMER ABDELHAMID",
+    "image": "images/img_1789321101120_56.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUEMMOUD Saci",
+    "image": "images/img_1789321101215_57.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUENDOUZ said",
+    "image": "images/img_1789321101310_58.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUENIFI Abdallah",
+    "image": "images/img_1789321101401_59.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERCHA  Mohammed",
+    "image": "images/img_1789321101493_60.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERCUMENE  AHMED",
+    "image": "images/img_1789321101584_61.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERMAT Mohamed",
+    "image": "images/img_1789321101673_62.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERNINE Ahmed",
+    "image": "images/img_1789321101765_63.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERRAICHE Hacène",
+    "image": "images/img_1789321101856_64.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUERROUMI   Abdelkader",
+    "image": "images/img_1789321101946_65.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUESSAB AHMED",
+    "image": "images/img_1789321102033_66.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUETTAF MOHAMED",
+    "image": "images/img_1789321102121_67.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUILANE Ammar",
+    "image": "images/img_1789321102214_68.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GUNIS  MOHAMED",
+    "image": "images/img_1789321102305_69.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "GURMOUCHE ABDESSEELEM",
+    "image": "images/img_1789321102397_70.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "GURRICHE RABAH",
@@ -6321,6 +6867,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HADJ ALI Arezki",
+    "image": "images/img_1798230884705_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "HADJ Ben Mohamed",
     "image": "images/img_1788717984090_28.jpg",
     "year": "",
@@ -6435,7 +6987,7 @@ const ARCHIVE = [
   },
   {
     "name": "HAFSI  BENAISSA",
-    "image": "images/img_1788717985222_46.jpg",
+    "image": "images/img_1789325375421_16.jpg",
     "year": "",
     "place": ""
   },
@@ -6687,6 +7239,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HAMZA  MOHAMED",
+    "image": "images/img_1789322619108_1.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "HAMZA Ali",
     "image": "images/HAMZA Ali..jpg",
     "keywords": "hamza ali"
@@ -6753,7 +7311,7 @@ const ARCHIVE = [
   },
   {
     "name": "HAOUACHA said.",
-    "image": "images/img_1788717988227_91.jpg",
+    "image": "images/img_1789580819144_44.jpg",
     "year": "",
     "place": ""
   },
@@ -6772,6 +7330,12 @@ const ARCHIVE = [
   {
     "name": "HAOUCH Mahfoud",
     "image": "images/img_1788717988423_94.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "HAOUES  MOHAMED",
+    "image": "images/img_1789322619203_3.jpg",
     "year": "",
     "place": ""
   },
@@ -6961,6 +7525,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HAZIL HADEF BEN MOHAMED  MECHTA OULED HEDADA  OULED MAKHLOUF",
+    "image": "images/img_1798384257484_0.jpg",
+    "year": "1920",
+    "place": "TAMZA KHENCHELA"
+  },
+  {
     "name": "HELLAL Amar",
     "image": "images/img_1788717990180_122.jpg",
     "year": "",
@@ -7057,6 +7627,24 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "HOGGAS DJRIDI",
+    "image": "images/img_1798382473517_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "HOGGAS LOUARDI  AMAR",
+    "image": "images/img_1798383131867_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "HOGGAS MOHAMED BEN BOUGUERRA 1910 OULED BOUDERHEM",
+    "image": "images/img_1798384093061_0.jpg",
+    "year": "",
+    "place": "مشتة اولاد عبد الرحمن  دولار بودرهم  الحامة خنشلة"
+  },
+  {
     "name": "HOHAMED Ben Mimoun",
     "image": "images/img_1788717991158_137.jpg",
     "year": "",
@@ -7131,6 +7719,12 @@ const ARCHIVE = [
     "keywords": "kaddour mohamed"
   },
   {
+    "name": "KADI",
+    "image": "images/img_1789322619888_10.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "KADRI Mohamed",
     "image": "images/KADRI Mohamed. ..jpg",
     "keywords": "kadri mohamed"
@@ -7160,6 +7754,12 @@ const ARCHIVE = [
     "name": "KEDDACHE Mohamed",
     "image": "images/KEDDACHE Mohamed. -.jpg",
     "keywords": "keddache mohamed"
+  },
+  {
+    "name": "Kemmoun Abdelkader ben Kaddour",
+    "image": "images/img_1798386393739_0.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "KENOUI  Tahar",
@@ -7338,6 +7938,18 @@ const ARCHIVE = [
   {
     "name": "KHELIFI  RABAH",
     "image": "images/img_1788719231466_23.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Khelifi Djelloul ben Abdelkader",
+    "image": "images/img_1798386323917_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Khelifi Djelloul ben Abdelkader",
+    "image": "images/img_1798386324368_0.jpg",
     "year": "",
     "place": ""
   },
@@ -7804,6 +8416,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "LAISSOUI  MOHAMED",
+    "image": "images/img_1789322619499_6.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "LAKAKSA DjELLOUL",
     "image": "images/img_1788790783871_28.jpg",
     "year": "",
@@ -8104,9 +8722,81 @@ const ARCHIVE = [
     "keywords": "louss mohamed"
   },
   {
+    "name": "M SELLEM Ramdane",
+    "image": "images/img_1789325374095_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "M UISRI Soltane",
+    "image": "images/img_1789325374205_1.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "M'HAMDI Mohamed",
+    "image": "images/img_1789325387379_167.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAACHOU  BOUDJEMA",
+    "image": "images/img_1789325374294_2.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAALI  BRAHIM",
+    "image": "images/img_1789325374386_3.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAALI Salem",
+    "image": "images/img_1789325374480_4.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAAZI Toufikh",
+    "image": "images/img_1789325374573_5.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MABROUKI Mohamed",
+    "image": "images/img_1789325374666_6.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MABROUKI Slimane",
+    "image": "images/img_1789325374764_7.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MADANI Kaddour",
+    "image": "images/img_1789325374857_8.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MADDADI Tahar",
     "image": "images/MADDADI Tahar..jpg",
     "keywords": "maddadi tahar"
+  },
+  {
+    "name": "MADI BOUDJEMA",
+    "image": "images/img_1789325374947_10.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MADI Embarek",
+    "image": "images/img_1789325375044_11.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MADI Mohamed",
@@ -8114,9 +8804,99 @@ const ARCHIVE = [
     "keywords": "madi mohamed"
   },
   {
+    "name": "MADJ AMOR",
+    "image": "images/img_1789325375137_13.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MADOUI  RABAT",
+    "image": "images/img_1789325375234_14.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAFIFI  LAKDAR",
+    "image": "images/img_1789325375330_15.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAGHMOULI Yahia",
+    "image": "images/img_1789325375512_17.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAGHRAOUI  TOUHAMI",
+    "image": "images/img_1789325375601_18.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDED SACI",
+    "image": "images/img_1789325375693_19.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDI Ahmed",
+    "image": "images/img_1789325375784_20.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDI Houcine",
+    "image": "images/img_1789325375875_21.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MAHDI Mohamed",
     "image": "images/MAHDI Mohamed..jpg",
     "keywords": "mahdi mohamed"
+  },
+  {
+    "name": "MAHDI TAHAR",
+    "image": "images/img_1789325375966_23.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDI Tayeb",
+    "image": "images/img_1789325376054_24.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDID  Mohand Ameziane",
+    "image": "images/img_1789325376146_25.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHDJOUB smail",
+    "image": "images/img_1789325376237_26.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHIDDINI  KHALED",
+    "image": "images/img_1789325376327_27.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHMOUD BEN ABDERHAMEN",
+    "image": "images/img_1789325376419_28.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHMOUDI  KADDOUR",
+    "image": "images/img_1789325376511_29.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MAHMOUDI Mohamed",
@@ -8124,9 +8904,81 @@ const ARCHIVE = [
     "keywords": "mahmoudi mohamed"
   },
   {
+    "name": "MAHNANE Mohamed",
+    "image": "images/img_1789325376605_31.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHOUCHE AbderrAHMANE",
+    "image": "images/img_1789325376693_32.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHOUD BEN ALLEL",
+    "image": "images/img_1789325376782_33.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHOUEL MOHAMMED",
+    "image": "images/img_1789325376873_34.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHRECHE   MOHAMED",
+    "image": "images/img_1789325376964_35.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHRECHE AKLI",
+    "image": "images/img_1789325377058_36.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHROUZ SLIMANE",
+    "image": "images/img_1789322620086_12.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAHZEM Abdallah",
+    "image": "images/img_1789325377149_38.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MAIACRE Ali",
     "image": "images/MAIACRE Ali.jpg",
     "keywords": "maiacre ali"
+  },
+  {
+    "name": "MAIWALD Gerhard",
+    "image": "images/img_1789325377241_40.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAIZA Khatir",
+    "image": "images/img_1789325377330_41.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Maizi Hanachi",
+    "image": "images/img_1789325377419_42.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAKHLOUF  MEZIANE",
+    "image": "images/img_1789325377508_43.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MAKHLOUF Mohamed",
@@ -8134,9 +8986,39 @@ const ARCHIVE = [
     "keywords": "makhlouf mohamed"
   },
   {
+    "name": "MAKHLOUFIA Salah",
+    "image": "images/img_1789325377599_45.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MALKI BouAleM",
+    "image": "images/img_1789325377691_46.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MALLALI ALI",
     "image": "images/MALLALI ALI.jpg",
     "keywords": "mallali ali"
+  },
+  {
+    "name": "MALLOUL Amar",
+    "image": "images/img_1789325377781_48.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAMER ouali",
+    "image": "images/img_1789325377870_49.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAMET Pierre",
+    "image": "images/img_1789325377957_50.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MAMMERI Mohamed",
@@ -8144,8 +9026,104 @@ const ARCHIVE = [
     "keywords": "mammeri mohamed"
   },
   {
+    "name": "MANA Mohammed",
+    "image": "images/img_1789325378047_52.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANMOU Ahmed",
+    "image": "images/img_1789325378136_53.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSERI Abderrahmane",
+    "image": "images/img_1789325378227_54.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSOUR Ahmed",
+    "image": "images/img_1789325378318_55.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "mansour akil",
+    "image": "images/img_1789325378407_56.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSOUR DOUADI",
+    "image": "images/img_1789325378497_57.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSOURI HOCINE",
+    "image": "images/img_1789325378587_58.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSOURI KHIER",
+    "image": "images/img_1789325378675_59.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MANSOURI Mohamed",
+    "image": "images/img_1789325378767_60.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Maouch Mahfoud",
+    "image": "images/img_1789325378875_61.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAOUDJ  AMAR",
+    "image": "images/img_1789325378967_62.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAOULI  SALAH",
+    "image": "images/img_1789325379056_63.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MARHOUN   ABDELKADER",
+    "image": "images/img_1789325379148_64.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAROUF Larbi",
+    "image": "images/img_1789325379239_65.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAROUF Mabrouk",
+    "image": "images/img_1789325379332_66.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "Marouf Mohamed",
     "image": "images/img_1788707816412_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MARS AOMAR",
+    "image": "images/img_1789325379428_67.jpg",
     "year": "",
     "place": ""
   },
@@ -8156,9 +9134,111 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "MARSOUK Abdelkader",
+    "image": "images/img_1789325379523_68.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MASMOUDI YAMINE",
+    "image": "images/img_1789322619792_9.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MASREF MenoUar",
+    "image": "images/img_1789325379616_70.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MASSANI",
+    "image": "images/img_1789325379710_71.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MATEK Abdelbaki",
+    "image": "images/img_1789325379806_72.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MATHOUM SEBTI",
+    "image": "images/img_1789325379896_73.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MATOUM SLIMAANE",
+    "image": "images/img_1789325379986_74.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAZENE   HOCINE",
+    "image": "images/img_1789325380079_75.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAZIAN Hocine",
+    "image": "images/img_1789325380170_76.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MAZOUZI Neussa",
+    "image": "images/img_1789325380263_77.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEBAREK Mohamed",
+    "image": "images/img_1789325380353_78.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEBAREK Zoubir",
+    "image": "images/img_1789325380445_79.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEBARKI Ali",
     "image": "images/MEBARKI Ali.jpg",
     "keywords": "mebarki ali"
+  },
+  {
+    "name": "MEBARKI El-Fateh",
+    "image": "images/img_1789325380534_81.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEBARKIA Abdallah",
+    "image": "images/img_1789325380623_82.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEBARKIA SMAIL",
+    "image": "images/img_1789325380714_83.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEBILE goudjemaa",
+    "image": "images/img_1789325380804_84.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECHAKA HAdi",
+    "image": "images/img_1789325380895_85.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MECHENENE Ali",
@@ -8166,14 +9246,104 @@ const ARCHIVE = [
     "keywords": "mechenene ali"
   },
   {
+    "name": "MECHERI CHERIF",
+    "image": "images/img_1789325380984_87.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECHIGHEL MadJid",
+    "image": "images/img_1789325381073_88.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECHIREL  Mohamed",
+    "image": "images/img_1789325381179_89.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECHOUCHE Ahcène",
+    "image": "images/img_1789325381269_90.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECHRE Amar",
+    "image": "images/img_1789325381361_91.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MECIFI SALAH",
+    "image": "images/img_1789325381456_92.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDAHDI MOKHTAR",
+    "image": "images/img_1789325381547_93.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEDEREG-NAROU Tahar",
     "image": "images/MEDEREG-NAROU Tahar..jpg",
     "keywords": "medereg-narou tahar"
   },
   {
+    "name": "MEDJADJI Ben aouda",
+    "image": "images/img_1789325381637_95.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEDJADJI Mohamed",
     "image": "images/MEDJADJI Mohamed..jpg",
     "keywords": "medjadji mohamed"
+  },
+  {
+    "name": "medjahed Mohamad",
+    "image": "images/img_1789325381727_97.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJAR Mohamed",
+    "image": "images/img_1789325381827_98.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJBER   Moktar",
+    "image": "images/img_1789325381925_99.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJELDI Alssa",
+    "image": "images/img_1789325382016_100.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJELDI Hocine",
+    "image": "images/img_1789325382106_101.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJELDI Khemissi",
+    "image": "images/img_1789325382197_102.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEDJELDI Tayeb",
+    "image": "images/img_1789325382286_103.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MEDJEROUB Mohamed",
@@ -8186,14 +9356,98 @@ const ARCHIVE = [
     "keywords": "medjiri mohamed"
   },
   {
+    "name": "MEDOUM  athmane",
+    "image": "images/img_1789325382380_106.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEFLAH Ahmed",
+    "image": "images/img_1789325382475_107.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEGGAZ Laouhari",
+    "image": "images/img_1789325382570_108.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEGHABAR MOHAMMED",
+    "image": "images/img_1789325382660_109.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEGHNEM LOUNAS",
+    "image": "images/img_1789325382753_110.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEGROUKI MOHAMED",
+    "image": "images/img_1789325382845_111.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEGUELLATI Ammar",
+    "image": "images/img_1789325382934_112.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEGUELLATI Mohamed",
     "image": "images/MEGUELLATI Mohamed. ..jpg",
     "keywords": "meguellati mohamed"
   },
   {
+    "name": "MEGUELLATNI  MOHAMED",
+    "image": "images/img_1789325383028_114.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEHENNI Tahar",
     "image": "images/MEHENNI Tahar..jpg",
     "keywords": "mehenni tahar"
+  },
+  {
+    "name": "MEHIRIS  SAID",
+    "image": "images/img_1789325383118_116.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEKHEBECHE  ABDELHAMID",
+    "image": "images/img_1789325383207_117.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEKKI-MouLay TayeB",
+    "image": "images/img_1789325383296_118.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MELIANI  Brahim",
+    "image": "images/img_1789325383391_119.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MELIANI Benaouda",
+    "image": "images/img_1789325383481_120.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MELIANI SEdok",
+    "image": "images/img_1789325383569_121.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MELLAK Mohamed",
@@ -8202,8 +9456,86 @@ const ARCHIVE = [
   },
   {
     "name": "MELLAL Tahar",
-    "image": "images/MELLAL Tahar.jpg",
+    "image": "images/img_1789325383658_123.jpg",
     "keywords": "mellal tahar"
+  },
+  {
+    "name": "MELLOUK Ahcène",
+    "image": "images/img_1789325383747_124.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENAA  MOHAMED",
+    "image": "images/img_1789325383838_125.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENAA Merouani",
+    "image": "images/img_1789325383928_126.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENACER MOHAMED",
+    "image": "images/img_1789325384019_127.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENADI Makhlouf",
+    "image": "images/img_1789325384108_128.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENADJAN Ammara",
+    "image": "images/img_1789325384198_129.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENDI OTHMANE",
+    "image": "images/img_1789325384288_130.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENILI Mohamed",
+    "image": "images/img_1789325384381_131.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MENOUER  SMAIN",
+    "image": "images/img_1789325384471_132.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERABTI",
+    "image": "images/img_1789325384560_134.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERAD  MOSTEFA",
+    "image": "images/img_1789325384652_135.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERAD Mohamed",
+    "image": "images/img_1789325384743_136.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERAHI Moussa",
+    "image": "images/img_1789325384834_137.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MERAOUANI Ali",
@@ -8211,9 +9543,207 @@ const ARCHIVE = [
     "keywords": "meraouani ali"
   },
   {
+    "name": "Merati Ali ben Abdelkader",
+    "image": "images/img_1798386420074_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERCHELA Hocine",
+    "image": "images/img_1789325384925_139.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERICHE Ahcène",
+    "image": "images/img_1789325385014_140.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEROUANI   ABDELKADER",
+    "image": "images/img_1789325385107_141.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEROUANI  SMAIN",
+    "image": "images/img_1789325385198_142.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERRIOUCHE Mohamed",
+    "image": "images/img_1789325385290_143.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERZOUK ABDELKADER",
+    "image": "images/img_1789325385380_144.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MERZOUK Mohamed",
+    "image": "images/img_1789325385472_145.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESBAHI  MOHAMED",
+    "image": "images/img_1789325385562_146.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESKINE  MILOUD",
+    "image": "images/img_1789325385652_147.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEslem Zohra  fille de Nani ben Ahmed",
+    "image": "images/img_1798385536448_0.jpg",
+    "year": "02 septembre 1925",
+    "place": "Tida"
+  },
+  {
+    "name": "MESLI Mohamed",
+    "image": "images/img_1789325385741_148.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESLOULI Essaid",
+    "image": "images/img_1789325385831_149.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESSAADIA Younes",
+    "image": "images/img_1789325385922_150.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Messala Laradj",
+    "image": "images/img_1789325386015_151.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESSALTI Abbès",
+    "image": "images/img_1789325386108_152.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Messaoudene Ahmed",
+    "image": "images/img_1789325386198_153.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESSAOUDI Hanmar",
+    "image": "images/img_1789325386288_154.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESSAOUDI Rachid",
+    "image": "images/img_1789325386380_155.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESSAOUDI salah",
+    "image": "images/img_1789325386471_156.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MESTFA ChAOUCH Mahmoud",
+    "image": "images/img_1789325386563_157.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "METAOUI M'hamed",
+    "image": "images/img_1789325386652_158.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "METIDJI    M'hamed",
+    "image": "images/img_1789325386745_159.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEZAACHE  MOHAMED",
+    "image": "images/img_1789325386836_160.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEZAACHE Laid",
+    "image": "images/img_1789325386927_161.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEZENDA Mansour",
+    "image": "images/img_1789325387017_162.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MEZIANE-BEN-TAHAR Kaddour",
     "image": "images/MEZIANE-BEN-TAHAR Kaddour..jpg",
     "keywords": "meziane-ben-tahar kaddour"
+  },
+  {
+    "name": "MEZIANI Chérif",
+    "image": "images/img_1789325387106_164.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEZOUGHI DAHOU",
+    "image": "images/img_1789325387196_165.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MEZZAI  Braham",
+    "image": "images/img_1789325387286_166.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MIHOUN Ben Ahmed",
+    "image": "images/img_1789325387468_168.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MILE Brahim",
+    "image": "images/img_1789325387557_169.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MILOUD-BENSOLTANA M Hamed",
+    "image": "images/img_1789325387645_170.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MILOUDI   MOHAMED",
+    "image": "images/img_1789325387735_171.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MIMOUN Ben Mohamed",
@@ -8221,14 +9751,164 @@ const ARCHIVE = [
     "keywords": "mimoun ben mohamed"
   },
   {
+    "name": "MIMOUN BEN MOSTEPHA",
+    "image": "images/img_1789325387826_173.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MIMOUN BRAIK",
+    "image": "images/img_1789325387916_174.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MIMOUNE Abdelkrim",
+    "image": "images/img_1789325388006_175.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MISSOUM  KADDOUR",
+    "image": "images/img_1789325388094_176.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MOHAMED",
     "image": "images/MOHAMED..jpg",
     "keywords": "mohamed"
   },
   {
+    "name": "MOHAMED",
+    "image": "images/img_1789322619402_5.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED",
+    "image": "images/img_1789325388369_180.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "Mohamed Ali",
     "image": "images/Mohamed Ali.jpg",
     "keywords": "mohamed ali"
+  },
+  {
+    "name": "MOHAMED ben Ahmed",
+    "image": "images/img_1789325388185_178.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED CHERIF Amar",
+    "image": "images/img_1789325388277_179.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_1",
+    "image": "images/img_1789325388458_181.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_2",
+    "image": "images/img_1789325388550_182.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_3",
+    "image": "images/img_1789325388640_183.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MoHAMED_4",
+    "image": "images/img_1789325388730_184.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_5",
+    "image": "images/img_1789325388821_185.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_6",
+    "image": "images/img_1789325388911_186.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_7",
+    "image": "images/img_1789325388997_187.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_8",
+    "image": "images/img_1789325389092_188.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_9",
+    "image": "images/img_1789325389181_189.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Mohamed_10",
+    "image": "images/img_1789325389270_190.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMED_11",
+    "image": "images/img_1789325389365_191.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMEDI Mohamed",
+    "image": "images/img_1789325389455_192.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAMMED Said",
+    "image": "images/img_1789325389547_193.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHAND AREZKI",
+    "image": "images/img_1789325389637_194.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHANED Ben  LAHOUAAINA",
+    "image": "images/img_1789325389727_195.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOHIEDDIME",
+    "image": "images/img_1789325389820_196.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKADEM  AHMED",
+    "image": "images/img_1789325389909_197.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MOKADEM MOHAMED",
@@ -8237,9 +9917,141 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "MOKDAD  ABDELKADER",
+    "image": "images/img_1789325390000_199.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKDAD Hokhtar",
+    "image": "images/img_1789325390090_200.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKEMAN  SEBTI",
+    "image": "images/img_1789325390181_201.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKHTAR",
+    "image": "images/img_1789325390272_202.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Mokhtar_1",
+    "image": "images/img_1789325390364_203.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKHTARI BOUZIENE",
+    "image": "images/img_1789325390455_204.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKNANE BELGACEM AYACHE",
+    "image": "images/img_1798383169368_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKRANI  SAIAH",
+    "image": "images/img_1789325390546_205.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOKRANI Hedi",
+    "image": "images/img_1789325390639_206.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Mokrani Salah",
+    "image": "images/img_1789325390729_207.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MORAKEB Kaddour",
+    "image": "images/img_1789325390820_208.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOSSA BAKRTI KHELLADI",
+    "image": "images/img_1789325390910_209.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOSTEFA-CHAOUCH Mahmoud",
+    "image": "images/img_1789325391000_210.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUBAREK Hacène",
+    "image": "images/img_1789325391092_211.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUBGACHE Mohamed",
+    "image": "images/img_1789325391182_212.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUFFOK  MOHAMED",
+    "image": "images/img_1789325391270_213.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Moughaz Abdelkader ben Mohamed",
+    "image": "images/img_1798385582103_0.jpg",
+    "year": "1930",
+    "place": "Tighremtine"
+  },
+  {
     "name": "MouHouB Mohamed",
     "image": "images/MouHouB Mohamed..jpg",
     "keywords": "mouhoub mohamed"
+  },
+  {
+    "name": "MOUHOUS KADDOUR",
+    "image": "images/img_1789325391361_215.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOULESSEHOUL Chérifa",
+    "image": "images/img_1789325391450_216.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUMEN Mahmoul",
+    "image": "images/img_1789325391540_217.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUNGACHE MOHAMED",
+    "image": "images/img_1789325391633_218.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUNOU  MOHAMED",
+    "image": "images/img_1789325391723_219.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "MOURAIA Mohamed",
@@ -8250,6 +10062,18 @@ const ARCHIVE = [
     "name": "moussadek  Mohamed",
     "image": "images/moussadek  Mohamed..jpg",
     "keywords": "moussadek  mohamed"
+  },
+  {
+    "name": "MouSSAOUI  Djilali",
+    "image": "images/img_1789325391813_222.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "MOUSSOUN Kaddour",
+    "image": "images/img_1789325391902_223.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "NAAR AHmed",
@@ -8367,9 +10191,21 @@ const ARCHIVE = [
     "keywords": "nekkache mohamed"
   },
   {
+    "name": "NEKKAI Mohamed",
+    "image": "images/img_1789325479911_1.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "NEZAR Mohamed",
     "image": "images/NEZAR Mohamed..jpg",
     "keywords": "nezar mohamed"
+  },
+  {
+    "name": "NEZZAR MANAA  BEN BOUHA BEN BOUDJEMAA ET DE NEZZAR FATMA",
+    "image": "images/img_1798383941591_0.jpg",
+    "year": "1929",
+    "place": "OULED MEHANIA REMILA KHENCHELA"
   },
   {
     "name": "NOUALA KADDOUR",
@@ -8408,6 +10244,18 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "OUADAH AHMED",
+    "image": "images/img_1789322619985_11.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Ouadah BEN KADA  ben Kaddour  ben Tayeb",
+    "image": "images/img_1798385651706_0.jpg",
+    "year": "1906",
+    "place": "Ouled Sidi Lazreg"
+  },
+  {
     "name": "OUDJANI Mohamed",
     "image": "images/OUDJANI Mohamed..jpg",
     "keywords": "oudjani mohamed"
@@ -8416,6 +10264,12 @@ const ARCHIVE = [
     "name": "OUDJATOUT Ali",
     "image": "images/OUDJATOUT Ali..jpg",
     "keywords": "oudjatout ali"
+  },
+  {
+    "name": "Ouessal Mustapha ben Mohamed",
+    "image": "images/img_1798386485511_0.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "OUMEDDOUR Mohamed",
@@ -8440,7 +10294,25 @@ const ARCHIVE = [
   },
   {
     "name": "RABAH",
-    "image": "images/img_1788530085961_21.jpg",
+    "image": "images/img_1789580818796_36.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RABAH",
+    "image": "images/img_1798230610028_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RABAH",
+    "image": "images/img_1798230719765_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RABAH",
+    "image": "images/img_1798230748020_0.jpg",
     "year": "",
     "place": ""
   },
@@ -8513,6 +10385,12 @@ const ARCHIVE = [
   {
     "name": "RAFFA Abdolmadjid",
     "image": "images/img_1788887185843_11.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "RAGHAY  AISSA AHMED",
+    "image": "images/img_1798382872603_0.jpg",
     "year": "",
     "place": ""
   },
@@ -8889,9 +10767,21 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "saadi mohand",
+    "image": "images/img_1789322620838_23.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "SAADI Tahar",
     "image": "images/SAADI Tahar.jpg",
     "keywords": "saadi tahar"
+  },
+  {
+    "name": "SAADNA SAAD",
+    "image": "images/img_1789322620559_20.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "SAADOUN MOHAMED",
@@ -8907,6 +10797,12 @@ const ARCHIVE = [
   {
     "name": "SABET Amar",
     "image": "images/img_1788795242585_8.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "sabri mohamed",
+    "image": "images/img_1789322620741_22.jpg",
     "year": "",
     "place": ""
   },
@@ -9437,6 +11333,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Sid Mohamed Aek",
+    "image": "images/img_1798386355042_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "SIDI ALI Tayeb",
     "image": "images/img_1788795247841_96.jpg",
     "year": "",
@@ -9626,14 +11528,56 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "TABERKOKT Djelloul",
+    "image": "images/img_1789580816303_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TABET Mahmoud",
+    "image": "images/img_1789580816805_1.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TABET Mohamed",
     "image": "images/TABET Mohamed..jpg",
     "keywords": "tabet mohamed"
   },
   {
+    "name": "TABET SACI",
+    "image": "images/img_1789580816880_3.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TABOUCHE Salah",
+    "image": "images/img_1789580816951_4.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TADJINE Mohamed",
     "image": "images/TADJINE Mohamed. -.jpg",
     "keywords": "tadjine mohamed"
+  },
+  {
+    "name": "TADJINE SALAH",
+    "image": "images/img_1789580817019_6.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAFER BACHIR",
+    "image": "images/img_1789580817089_7.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAFHA  Tayeb",
+    "image": "images/img_1789580817159_8.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "TAGUELMIMET AHMED",
@@ -9647,19 +11591,79 @@ const ARCHIVE = [
     "keywords": "tahar ben djillali"
   },
   {
+    "name": "TAHEUR  BOUDJAMA",
+    "image": "images/img_1789580817230_11.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAHRI Hadj",
+    "image": "images/img_1789580817301_12.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAIBI ABDELAZIZE",
+    "image": "images/img_1789580817372_13.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAIF Ahmed",
+    "image": "images/img_1789580817444_14.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TAKBOU Ali",
     "image": "images/TAKBOU Ali.jpg",
     "keywords": "takbou ali"
   },
   {
+    "name": "TAKOUK   MOHAMED",
+    "image": "images/img_1789580817518_16.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAKOUK liocine",
+    "image": "images/img_1789580817593_17.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TALAH Mabrouk",
+    "image": "images/img_1789580817664_18.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TALHA Ali",
-    "image": "images/TALHA Ali..jpg",
+    "image": "images/img_1789580817735_19.jpg",
     "keywords": "talha ali"
   },
   {
+    "name": "TALIA BOUDALI",
+    "image": "images/img_1789580817804_20.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TALMAT Mohamed",
-    "image": "images/TALMAT Mohamed..jpg",
+    "image": "images/img_1789580817874_21.jpg",
     "keywords": "talmat mohamed"
+  },
+  {
+    "name": "TAMERIOUT  HOUCINE",
+    "image": "images/img_1789580817945_22.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TAREB  Khélifa",
+    "image": "images/img_1789580818018_23.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "TAZELMATI Ali",
@@ -9667,13 +11671,79 @@ const ARCHIVE = [
     "keywords": "tazelmati ali"
   },
   {
+    "name": "TAZEROUTI  BOUALEM",
+    "image": "images/img_1789580818090_25.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TAZIR Mohamed",
-    "image": "images/TAZIR Mohamed..jpg",
+    "image": "images/img_1789580818161_26.jpg",
     "keywords": "tazir mohamed"
   },
   {
+    "name": "TEBESSI Said",
+    "image": "images/img_1789580818231_27.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEBIB KHALIFA",
+    "image": "images/img_1789580818301_28.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEFAHI EIAID",
+    "image": "images/img_1789580818372_29.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEFAHI KADDA",
+    "image": "images/img_1789580818441_30.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEFFAHI AISSA",
+    "image": "images/img_1789580818512_31.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEFFANI BEN AZOUZ",
+    "image": "images/img_1789322618888_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TEKFA Mammar",
+    "image": "images/img_1789580818583_33.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TELAIDJIA Brahim",
+    "image": "images/img_1789580818656_34.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TELBA  Mohamed",
+    "image": "images/img_1789580818726_35.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TEMMAR Rabah",
-    "image": "images/img_1788530086565_28.jpg",
+    "image": "images/img_1789580818862_37.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TENAZET Abdelkader",
+    "image": "images/img_1789580818937_38.jpg",
     "year": "",
     "place": ""
   },
@@ -9683,9 +11753,39 @@ const ARCHIVE = [
     "keywords": "terkmane mohamed"
   },
   {
+    "name": "TERRAS  ALI",
+    "image": "images/img_1789580819006_41.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TERRRA HOUCINE",
+    "image": "images/img_1789580819075_42.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TIBA ALI",
     "image": "images/TIBA ALI.jpg",
     "keywords": "tiba ali"
+  },
+  {
+    "name": "TINKELINE Ahmed",
+    "image": "images/img_1789580819214_45.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TIOUR TURQUI",
+    "image": "images/img_1789322620183_13.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TIOUR Turquie",
+    "image": "images/img_1789580819288_47.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "TiRROU Tahar",
@@ -9693,9 +11793,123 @@ const ARCHIVE = [
     "keywords": "tirrou tahar"
   },
   {
+    "name": "TISSERNI Mohamed",
+    "image": "images/img_1789580819357_49.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TIZDAGH Amar",
+    "image": "images/img_1789580819427_50.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TLEMCANI Ali",
-    "image": "images/TLEMÇANI Ali.jpg",
+    "image": "images/img_1789580819497_51.jpg",
     "keywords": "tlemçani ali",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOBBA Abdelhamid",
+    "image": "images/img_1789580819567_52.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOBBA Mekki",
+    "image": "images/img_1789580819637_53.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOBBAL ABDELHAFID",
+    "image": "images/img_1789580819705_54.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOLBA houcine",
+    "image": "images/img_1789580819777_55.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOLBA MOHAMED",
+    "image": "images/img_1789580819848_56.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUAHRIA Hoses",
+    "image": "images/img_1789580819918_57.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUAL Lakdar",
+    "image": "images/img_1789580819990_58.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUAREF NOUAR",
+    "image": "images/img_1789580820060_59.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUAREG Mohamed",
+    "image": "images/img_1789580820130_60.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUAZZi  Mohamed",
+    "image": "images/img_1789580820198_61.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUBAL  Saleh",
+    "image": "images/img_1789580820266_62.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUBAL Chérif",
+    "image": "images/img_1789580820336_63.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Toudji Mourad",
+    "image": "images/img_1798230852471_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUHAMI ABDELLAH",
+    "image": "images/img_1789580820409_64.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUHAMI AMar",
+    "image": "images/img_1789580820480_65.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUHAMI RAMDANE",
+    "image": "images/img_1789322620467_18.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUHARIA Amor",
+    "image": "images/img_1789580820550_67.jpg",
     "year": "",
     "place": ""
   },
@@ -9711,8 +11925,56 @@ const ARCHIVE = [
     "keywords": "touleb ali"
   },
   {
+    "name": "TOUMI    ABDALLAH",
+    "image": "images/img_1789580820690_70.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUMI Abbes",
+    "image": "images/img_1789580820758_71.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOUMI ABDLLAH",
+    "image": "images/img_1789580820827_72.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "TOUMI Mahieddine",
     "image": "images/img_1788708920564_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Touzi El-Hadj",
+    "image": "images/img_1789580820899_73.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TOWAREF Caib",
+    "image": "images/img_1789580820967_74.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TRAOUDI Guemre",
+    "image": "images/img_1789580821039_75.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TREA Amara",
+    "image": "images/img_1789580821109_76.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "TRIA LAKHDAR",
+    "image": "images/img_1789580821178_77.jpg",
     "year": "",
     "place": ""
   },
@@ -10074,6 +12336,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "ZIADI  Miloud",
+    "image": "images/img_1789325480030_3.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "ZIADI Mohaned",
     "image": "images/img_1788792069742_46.jpg",
     "year": "",
@@ -10165,6 +12433,12 @@ const ARCHIVE = [
   {
     "name": "ZOUAOUI  Mohamed",
     "image": "images/img_1788792070695_62.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "ZOUAOUI MAHBOUBI BEN DJEMAI BEN MOUSSA",
+    "image": "images/img_1798232268800_0.png",
     "year": "",
     "place": ""
   },
@@ -10316,5 +12590,83 @@ const DOCUMENTS_ARCHIVE = [
     ],
     "year": "",
     "place": ""
+  },
+  {
+    "document_title": "رابح بيطاط رحـــمـه الله",
+    "image": "documents_images/doc_1789326152203_0.jpg",
+    "images": [
+      "documents_images/doc_1789326152203_0.jpg",
+      "documents_images/doc_1789326152296_1.jpg"
+    ],
+    "names": [
+      "رابح بيطاط رحـــمـه الله"
+    ],
+    "pageNames": [
+      [],
+      []
+    ],
+    "year": "",
+    "place": ""
+  },
+  {
+    "document_title": "قائمة بأسماء قادة الثورة والكوادر السياسية المبحوث عنهم",
+    "image": "documents_images/doc_1789500210667_0.jpg",
+    "images": [
+      "documents_images/doc_1789500210667_0.jpg",
+      "documents_images/doc_1789500210805_1.jpg",
+      "documents_images/doc_1789500210897_2.jpg",
+      "documents_images/doc_1789500210990_3.jpg",
+      "documents_images/doc_1789500211083_4.jpg",
+      "documents_images/doc_1789500211175_5.jpg",
+      "documents_images/doc_1789500211266_6.jpg",
+      "documents_images/doc_1789500211356_7.jpg",
+      "documents_images/doc_1789500211451_8.jpg",
+      "documents_images/doc_1789500211547_9.jpg",
+      "documents_images/doc_1789500211646_10.jpg",
+      "documents_images/doc_1789500211743_11.jpg",
+      "documents_images/doc_1789500211836_12.jpg",
+      "documents_images/doc_1789500211929_13.jpg",
+      "documents_images/doc_1789500212024_14.jpg",
+      "documents_images/doc_1789500212117_15.jpg",
+      "documents_images/doc_1789500212211_16.jpg",
+      "documents_images/doc_1789500212307_17.jpg",
+      "documents_images/doc_1789500212404_18.jpg",
+      "documents_images/doc_1789500212498_19.jpg",
+      "documents_images/doc_1789500212592_20.jpg",
+      "documents_images/doc_1789500212687_21.jpg",
+      "documents_images/doc_1789500212785_22.jpg",
+      "documents_images/doc_1789500212884_23.jpg"
+    ],
+    "names": [
+      "قائمة بأسماء قادة الثورة والكوادر السياسية المبحوث عنهم"
+    ],
+    "pageNames": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "year": "جويلية 1956",
+    "place": "مقاطعة الجزائر"
   }
 ];

@@ -2232,6 +2232,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Benallal Adda ben Belkacem",
+    "image": "images/img_1798386521347_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BENAMEUR Lakhdar",
     "image": "images/img_1788616780144_156.jpg",
     "year": "",
@@ -4664,6 +4670,12 @@ const ARCHIVE = [
   {
     "name": "CHABOURI Amar",
     "image": "images/img_1788640298640_10.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Chadli Djilali ben Boudebissa",
+    "image": "images/img_1798386503001_0.jpg",
     "year": "",
     "place": ""
   },
@@ -7744,6 +7756,12 @@ const ARCHIVE = [
     "keywords": "keddache mohamed"
   },
   {
+    "name": "Kemmoun Abdelkader ben Kaddour",
+    "image": "images/img_1798386393739_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "KENOUI  Tahar",
     "image": "images/KENOUI  Tahar.jpg",
     "keywords": "kenoui  tahar"
@@ -7920,6 +7938,18 @@ const ARCHIVE = [
   {
     "name": "KHELIFI  RABAH",
     "image": "images/img_1788719231466_23.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Khelifi Djelloul ben Abdelkader",
+    "image": "images/img_1798386323917_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Khelifi Djelloul ben Abdelkader",
+    "image": "images/img_1798386324368_0.jpg",
     "year": "",
     "place": ""
   },
@@ -9513,6 +9543,12 @@ const ARCHIVE = [
     "keywords": "meraouani ali"
   },
   {
+    "name": "Merati Ali ben Abdelkader",
+    "image": "images/img_1798386420074_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MERCHELA Hocine",
     "image": "images/img_1789325384925_139.jpg",
     "year": "",
@@ -10228,6 +10264,12 @@ const ARCHIVE = [
     "name": "OUDJATOUT Ali",
     "image": "images/OUDJATOUT Ali..jpg",
     "keywords": "oudjatout ali"
+  },
+  {
+    "name": "Ouessal Mustapha ben Mohamed",
+    "image": "images/img_1798386485511_0.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "OUMEDDOUR Mohamed",
@@ -11287,6 +11329,12 @@ const ARCHIVE = [
   {
     "name": "SIAGHI SALAH",
     "image": "images/img_1788795247778_95.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Sid Mohamed Aek",
+    "image": "images/img_1798386355042_0.jpg",
     "year": "",
     "place": ""
   },
