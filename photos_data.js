@@ -1,5 +1,11 @@
 const ARCHIVE = [
   {
+    "name": "Abaidia Tayeb ben Kaddour",
+    "image": "images/img_1798387067504_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "ABAINIA Lakhdare",
     "image": "images/img_1788605168061_0.jpg",
     "year": "",
@@ -1008,6 +1014,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Aoussi Belkacem ben Kaddour",
+    "image": "images/img_1798386945496_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "ARAB ALI",
     "image": "images/img_1788640313592_1.jpg",
     "year": "",
@@ -1674,6 +1686,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Belhachemi Djelloul ben Miloud",
+    "image": "images/img_1798386842193_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BELHADAD MOHAMED",
     "image": "images/img_1788616773491_67.jpg",
     "year": "",
@@ -2168,6 +2186,12 @@ const ARCHIVE = [
   {
     "name": "BENABOU Lekhdar",
     "image": "images/img_1788616779564_147.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Benacer Ftouma fille de Mohamed",
+    "image": "images/img_1798387082209_0.jpg",
     "year": "",
     "place": ""
   },
@@ -3379,6 +3403,12 @@ const ARCHIVE = [
     "keywords": "boudali ali"
   },
   {
+    "name": "Boudali ben Mohamed 1941 Teghif El Gharbia",
+    "image": "images/img_1798386784778_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "BOUDCHANE abdallah",
     "image": "images/img_1788616793045_328.jpg",
     "year": "",
@@ -4480,6 +4510,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Bouzid Aoun Allah BEN  Moulay Tayeb",
+    "image": "images/img_1798387025971_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "bouzit mohmed",
     "image": "images/img_1788616804557_487.jpg",
     "year": "",
@@ -5010,6 +5046,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Cherifi Othmane ben El Hadj ben Mohamed",
+    "image": "images/img_1798386699915_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "CHERIGUI Mohamed",
     "image": "images/CHERIGUI Mohamed..jpg",
     "keywords": "cherigui mohamed"
@@ -5228,6 +5270,12 @@ const ARCHIVE = [
   {
     "name": "DAMAOUI  DAHO",
     "image": "images/img_1788690241048_6.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Daoud Abed ben Ahmed",
+    "image": "images/img_1798386961749_0.jpg",
     "year": "",
     "place": ""
   },
@@ -6744,6 +6792,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Hachemi Abdelkader ben Boualem",
+    "image": "images/img_1798386882923_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "HACHEMI Tayeb",
     "image": "images/img_1788717982958_10.jpg",
     "year": "",
@@ -7745,6 +7799,12 @@ const ARCHIVE = [
     "keywords": "kanoun ali_1"
   },
   {
+    "name": "Katiba Fares",
+    "image": "images/img_1798386816249_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "KEBAILI Rabah",
     "image": "images/img_1788530085560_16.jpg",
     "year": "",
@@ -7869,6 +7929,12 @@ const ARCHIVE = [
     "name": "KHEIDDIN Ali",
     "image": "images/KHEIDDIN Ali.jpg",
     "keywords": "kheiddin ali"
+  },
+  {
+    "name": "Kheiroudi Ahmed",
+    "image": "images/img_1798386922819_0.jpg",
+    "year": "",
+    "place": ""
   },
   {
     "name": "KHELAIFIA Toumi",
@@ -9734,6 +9800,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Miloud Amer ben Aouda ben Mohamed",
+    "image": "images/img_1798387040918_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "MILOUD-BENSOLTANA M Hamed",
     "image": "images/img_1789325387645_170.jpg",
     "year": "",
@@ -9742,6 +9814,18 @@ const ARCHIVE = [
   {
     "name": "MILOUDI   MOHAMED",
     "image": "images/img_1789325387735_171.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Mimoun Abdelkader ben Nacer ben Salem",
+    "image": "images/img_1798386722771_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Mimoun Bechir Zarzi",
+    "image": "images/img_1798386998176_0.jpg",
     "year": "",
     "place": ""
   },
@@ -10631,6 +10715,12 @@ const ARCHIVE = [
     "keywords": "remadna mohamed"
   },
   {
+    "name": "Remiche Amar ben Mohamed ben Djilali",
+    "image": "images/img_1798386979591_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "RESSA Ali",
     "image": "images/RESSA Ali.jpg",
     "keywords": "ressa ali"
@@ -11130,6 +11220,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Seddik Miloud ben Mohamed ben Seddik",
+    "image": "images/img_1798386861326_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "SEDDOUKI Diillali",
     "image": "images/img_1788795245681_64.jpg",
     "year": "",
@@ -11269,6 +11365,12 @@ const ARCHIVE = [
   {
     "name": "SENOUCI Adda",
     "image": "images/img_1788795247017_86.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
+    "name": "Senoussi Zaza fille de Mouaffak",
+    "image": "images/img_1798386760337_0.jpg",
     "year": "",
     "place": ""
   },
