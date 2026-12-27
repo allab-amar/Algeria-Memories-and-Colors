@@ -648,9 +648,9 @@ footer strong {
       <div>
         <div class="card-badge" style="display:inline-flex; align-items:center; flex-wrap:wrap; gap:8px;">
           <span>📁</span>
-          <span id="photosCountBadge">2.077 صورة متوفرة</span>
+          <span id="photosCountBadge">2.091 صورة متوفرة</span>
           <span style="opacity:0.4;">|</span>
-          <span id="lastUpdateBadge" style="font-size:13px; opacity:0.9;">🕒 آخر تحديث: 25/12/2026</span>
+          <span id="lastUpdateBadge" style="font-size:13px; opacity:0.9;">🕒 آخر تحديث: 27/12/2026</span>
         </div>
         <div class="card-cta-btn">
           <span>🔍 البحث في أرشيف الصور</span>
@@ -697,13 +697,29 @@ footer strong {
 </footer>
 
 <!-- Load Data and Populate Live Counts -->
-<script src="photos_data.js?v=2077" defer></script>
+<script src="photos_data.js?v=2091" defer></script>
 <script>
 function updateAllLiveCounts() {
-  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2077;
+  const photoCount = (typeof ARCHIVE !== 'undefined') ? ARCHIVE.length : 2091;
 
   const photosBadge = document.getElementById('photosCountBadge');
   if (photosBadge) photosBadge.textContent = photoCount.toLocaleString('ar-DZ') + ' صورة متوفرة';
+
+  const lastUpdateBadge = document.getElementById('lastUpdateBadge');
+  if (lastUpdateBadge) {
+    fetch('photos_data.js', { method: 'HEAD', cache: 'no-store' })
+      .then(res => {
+        const lm = res.headers.get('Last-Modified');
+        if (!lm) return;
+        const d = new Date(lm);
+        if (isNaN(d.getTime())) return;
+        const dd = String(d.getDate()).padStart(2, '0');
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const yyyy = d.getFullYear();
+        lastUpdateBadge.textContent = `🕒 آخر تحديث: ${dd}/${mm}/${yyyy}`;
+      })
+      .catch(() => {});
+  }
 }
 
 // Run upon DOMContentLoaded (after deferred photos_data.js executes)
