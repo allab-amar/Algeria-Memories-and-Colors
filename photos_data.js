@@ -924,6 +924,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Antouri dit Antri Laaradj BEN  Larbi ould Boualem",
+    "image": "images/img_1798385779640_0.jpg",
+    "year": "",
+    "place": ""
+  },
+  {
     "name": "AOUADI  Zab",
     "image": "images/img_1788605178336_148.jpg",
     "year": "",
@@ -4380,6 +4386,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Bouzboudja Fatima BENT    Abdou (Sabria)",
+    "image": "images/img_1798385839698_0.jpg",
+    "year": "17 aout 1936",
+    "place": "Mostaganem"
+  },
+  {
     "name": "BOUZELMATE El-Haddi",
     "image": "images/img_1788616803648_475.jpg",
     "year": "",
@@ -5112,6 +5124,12 @@ const ARCHIVE = [
     "name": "CHOUABNA Madjid",
     "image": "images/img_1788640302866_78.jpg",
     "year": "",
+    "place": ""
+  },
+  {
+    "name": "Chouaref Mohamed ben Chennouf",
+    "image": "images/img_1798385696222_0.jpg",
+    "year": "1939",
     "place": ""
   },
   {
@@ -5996,6 +6014,12 @@ const ARCHIVE = [
     "name": "FEDDAOUI   ABDLHAMID",
     "image": "images/img_1788716462650_12.jpg",
     "year": "",
+    "place": ""
+  },
+  {
+    "name": "Fedoul Hocine ben Mohamed",
+    "image": "images/img_1798385735607_0.jpg",
+    "year": "1940",
     "place": ""
   },
   {
@@ -9543,6 +9567,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "MEslem Zohra  fille de Nani ben Ahmed",
+    "image": "images/img_1798385536448_0.jpg",
+    "year": "02 septembre 1925",
+    "place": "Tida"
+  },
+  {
     "name": "MESLI Mohamed",
     "image": "images/img_1789325385741_148.jpg",
     "year": "",
@@ -9947,6 +9977,12 @@ const ARCHIVE = [
     "place": ""
   },
   {
+    "name": "Moughaz Abdelkader ben Mohamed",
+    "image": "images/img_1798385582103_0.jpg",
+    "year": "1930",
+    "place": "Tighremtine"
+  },
+  {
     "name": "MouHouB Mohamed",
     "image": "images/MouHouB Mohamed..jpg",
     "keywords": "mouhoub mohamed"
@@ -10176,6 +10212,12 @@ const ARCHIVE = [
     "image": "images/img_1789322619985_11.jpg",
     "year": "",
     "place": ""
+  },
+  {
+    "name": "Ouadah BEN KADA  ben Kaddour  ben Tayeb",
+    "image": "images/img_1798385651706_0.jpg",
+    "year": "1906",
+    "place": "Ouled Sidi Lazreg"
   },
   {
     "name": "OUDJANI Mohamed",
